@@ -134,7 +134,7 @@
     <div class="intro">
       <p class="lede">I’m a software engineer with a biology background. I build AI agents and production software, and I train models on biological and medical data.</p>
       <p class="now">Software Engineer IV at Spheros Environmental. MS in computational biology from Carnegie Mellon, after a BS in Biology and a BA in Computer Science at UMass Amherst.</p>
-      <p class="links"><a class="button" href="mailto:rohanadla8@gmail.com">Email me</a><a class="button button--line" data-config="calendly" href="https://calendly.com/rohanadla8/30min">Book a time</a><a href="https://www.linkedin.com/in/rohan-adla">LinkedIn</a><a href="https://github.com/rohan-ynwa">GitHub</a></p>
+      <p class="links"><a class="button" href="mailto:rohanadla8@gmail.com">Email me</a><a class="button button--line" data-config="calendly" href="https://calendly.com/rohanadla8/30min" rel="noreferrer noopener">Book a time</a><a href="https://www.linkedin.com/in/rohan-adla" rel="noreferrer noopener">LinkedIn</a><a href="https://github.com/rohan-ynwa" rel="noreferrer noopener">GitHub</a></p>
     </div>
   </div>
 
@@ -161,7 +161,7 @@
               <p>When I change the agent I run it against 60 test weeks before it goes out. I made a trace viewer for it too, so I can read a review back as a transcript and see each tool call and what got thrown out. Prompt caching cut the cost of a review in half.</p>
               <p>You can ask it training questions too. It answers from open‑access papers and has to quote the passage word for word, otherwise the answer is held back, and if the papers don’t cover something it won’t answer.</p>
               <p class="tools">React, Node.js, Claude</p>
-              <a class="button" href="https://pwr-up.vercel.app">Open pwr-up</a>
+              <a class="button" href="https://pwr-up.vercel.app" rel="noreferrer noopener">Open pwr-up</a>
             </div>
           </div></div>
         </li>
@@ -240,7 +240,7 @@
           <div class="panel" id="ecg-detail"><div>
             <div class="detail">
               <p>I turned 12,334 recordings into wavelet spectrograms so I could use a pretrained ResNet-18 on them, and I changed the network to take all 12 leads. I split the data by patient so the same person can’t end up in both training and testing.</p>
-              <p class="tools">Python, PyTorch, ResNet-18<a href="https://github.com/rohan-ynwa/al-ecg-spectrogram-net">Read the code</a></p>
+              <p class="tools">Python, PyTorch, ResNet-18<a href="https://github.com/rohan-ynwa/al-ecg-spectrogram-net" rel="noreferrer noopener">Read the code</a></p>
             </div>
           </div></div>
         </li>
@@ -280,9 +280,8 @@
           </h3>
           <div class="panel" id="bluefish-detail"><div>
             <div class="detail">
-              <p>I run BlueFish, which counts fish on the Columbia and Snake rivers. We run about 15 fish ladders on it for five organizations, and seven organizations use it altogether. I led the development for a lot of that, and I architected the AWS setup and the database along with the front end and back end.</p>
-              <p>A computer vision model identifies the fish and people review what it found, and I built that whole review side. The QC tools and the analyses that measure how well the model is doing are mine too, and we use them to decide when a site can count without a person checking it.</p>
-              <p>Data ingest used to hit a 15-minute timeout, and I got it down to 2 seconds.</p>
+              <p>BlueFish counts fish on the Columbia and Snake rivers, and it’s deployed at federal and regional hydroelectric projects across the Pacific Northwest. I run it, and I re-architected the front end and designed the whole UI and UX, a lot of it from scratch.</p>
+              <p>A computer vision model identifies the fish and people review what it found. I built the review workflow, along with the QC tools and the analyses that measure how well the model is doing, and we use those to decide when a site can count without a person checking it. A reviewer covers 16 hours of fish passage in about 20 minutes a day.</p>
               <p class="tools">Python, React, Django, MySQL, AWS</p>
             </div>
           </div></div>
@@ -296,22 +295,22 @@
           </h3>
           <div class="panel" id="water-transactions-detail"><div>
             <div class="detail">
-              <p>Partner organizations across the Columbia Basin use this to keep track of their water transactions, along with habitat and water-quality data. As lead developer I have two engineers working with me, and I’ve been on it since the first client testing, before it launched in 2022.</p>
+              <p>The foundation describes the program as the largest voluntary instream flow restoration program in the country. State, local and tribal agencies and nonprofits across the Columbia Basin use the platform to keep track of their water transactions, along with habitat and water-quality data. As lead developer I have two engineers working with me, and I’ve been on it since the first client testing, before it launched in 2022.</p>
               <p>I owned the UI and UX from start to finish and set the design standards it still uses. I modeled the stream networks and watershed data so they sit in the same database as decades of transaction records.</p>
-              <p class="tools">React, Django, Leaflet, AWS</p>
+              <p class="tools">React, Django, Leaflet, AWS<a href="https://www.nfwf.org/programs/columbia-basin-water-transactions-program/columbia-basin-water-transactions-program-2025" rel="noreferrer noopener">About the program</a></p>
             </div>
           </div></div>
         </li>
         <li id="river-data">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="river-data-detail">
-              <span class="toggle__text"><span class="toggle__name">Clackamas River Data System (CLADS)</span> Fisheries and environmental records for an electric utility</span>
+              <span class="toggle__text"><span class="toggle__name">Clackamas River Data System (CLADS)</span> Fisheries and environmental records</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="river-data-detail"><div>
             <div class="detail">
-              <p>CLADS has been running since 2018 and holds more than 70 years of the utility’s fisheries data. I’ve redesigned parts of it since I joined, and I did a lot of the work of moving its database from SQL Server to MySQL.</p>
+              <p>CLADS has been running since 2018 and holds more than 70 years of fisheries data. I’ve redesigned parts of it since I joined, and I did a lot of the work of moving its database from SQL Server to MySQL.</p>
               <p>I rebuilt the way new data comes in, and it runs on serverless AWS now.</p>
               <p class="tools">MySQL, AWS Lambda, Amazon S3</p>
             </div>
@@ -340,7 +339,7 @@
       <p>I write Python, TypeScript, SQL and R. For models I use PyTorch, scikit‑learn and Scanpy, and for software I use React, Django, Docker and AWS.</p>
       <div class="contact" id="contact">
         <a class="mail" href="mailto:rohanadla8@gmail.com">rohanadla8@gmail.com</a>
-        <p class="links"><a data-config="calendly" href="https://calendly.com/rohanadla8/30min">Book a time</a><a href="https://www.linkedin.com/in/rohan-adla">LinkedIn</a><a href="https://github.com/rohan-ynwa">GitHub</a></p>
+        <p class="links"><a data-config="calendly" href="https://calendly.com/rohanadla8/30min" rel="noreferrer noopener">Book a time</a><a href="https://www.linkedin.com/in/rohan-adla" rel="noreferrer noopener">LinkedIn</a><a href="https://github.com/rohan-ynwa" rel="noreferrer noopener">GitHub</a></p>
       </div>
     </div>
   </section>
