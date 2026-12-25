@@ -157,8 +157,8 @@
           <div class="panel" id="pwr-up-detail"><div>
             <div class="detail">
               <p>pwr-up is a training log for powerlifting that I built end to end, and about five people use it every day. You log your sets at the gym, with or without signal, and they sync to a Google spreadsheet your coach can edit. There are 112 unit tests that run in CI on every pull request.</p>
-              <p>Once a week a Claude agent goes through your training and suggests changes, which you can approve or reject. It only has read-only tools, so it can’t touch the plan itself. There’s also a check in the code that throws out any suggestion that doesn’t quote a number from your log.</p>
-              <p>When I change the agent I run it against 60 test weeks before it goes out. I also made a trace viewer so I can read a review back as a transcript and see each tool call and what the check threw out. Prompt caching cut the cost of a review in half.</p>
+              <p>Once a week a Claude agent goes through your training and suggests changes, which you can approve or reject. It only has read-only tools, so it can’t touch the plan itself. If a suggestion doesn’t quote a number from your log, the code throws it out.</p>
+              <p>When I change the agent I run it against 60 test weeks before it goes out. I made a trace viewer for it too, so I can read a review back as a transcript and see each tool call and what got thrown out. Prompt caching cut the cost of a review in half.</p>
               <p>You can ask it training questions too. It answers from open‑access papers and has to quote the passage word for word, otherwise the answer is held back, and if the papers don’t cover something it won’t answer.</p>
               <p class="tools">React, Node.js, Claude</p>
               <a class="button" href="https://pwr-up.vercel.app">Open pwr-up</a>
@@ -174,7 +174,7 @@
           </h3>
           <div class="panel" id="medical-agent-detail"><div>
             <div class="detail">
-              <p>I test the safety rules and the prompt-injection defenses on an agent the lab is building. I also check what it says against the papers it cites to see if they back it up, and I’m helping design the fixes. There’s a manuscript in preparation that I’m a co‑author on.</p>
+              <p>I test the safety rules and the prompt-injection defenses on an agent the lab is building. I check what it says against the papers it cites to see if they back it up, and I’m helping design the fixes. There’s a manuscript in preparation that I’m a co‑author on.</p>
             </div>
           </div></div>
         </li>
@@ -188,7 +188,7 @@
           <div class="panel" id="agent-audit-detail"><div>
             <div class="detail">
               <p>For a generative AI class I ran protein-structure and gene expression analyses through an AI agent, and then redid them myself to check its work. It had 8 of the 9 cell types labeled wrong because it only looked for markers in the most variable genes.</p>
-              <p>There was also an error in how the residues were numbered, and if I hadn’t caught it every structural measurement would have been in the wrong place.</p>
+              <p>The residues were numbered wrong too, and if I hadn’t caught that, every structural measurement would have been in the wrong place.</p>
               <p class="tools">Claude, OpenScience</p>
             </div>
           </div></div>
@@ -211,7 +211,7 @@
           <div class="panel" id="scgpt-detail"><div>
             <div class="detail">
               <p>I did this with Vania Halim and Dylan Setiawan at Carnegie Mellon. The model predicts gene expression in a lung cell from the cells around it, and my part was the fine‑tuning study.</p>
-              <p>I fine‑tuned scGPT’s receiver encoder with rank-8 LoRA and it beat the frozen version in every seed I ran. I also ran two controls of the same size to see if the extra capacity explained it, and neither of them beat the frozen version.</p>
+              <p>I fine‑tuned scGPT’s receiver encoder with rank-8 LoRA and it beat the frozen version in every seed I ran. To see if the extra capacity explained it, I ran two controls of the same size, and neither of them beat the frozen version.</p>
               <p class="tools">Python, PyTorch, LoRA, Terraform, Nextflow</p>
             </div>
           </div></div>
@@ -267,8 +267,7 @@
         <h2 id="production">Production software</h2>
         <p class="when">Spheros Environmental, 2022 to present</p>
         <div class="role">
-          <p>I’ve spent four years building software with fisheries and water scientists, and I’m the technical lead on our fisheries and environmental data platforms. I design the AWS architecture for them too.</p>
-          <p>I also led the software work for the company’s SOC 2 compliance.</p>
+          <p>I’ve gone from Software Engineer I to IV in four years, and I’m now the technical lead and AWS architect for our fisheries and environmental data systems. Our clients include federal agencies and utilities. Along the way I trained our newer engineers and led the software work for the company’s SOC 2 compliance.</p>
         </div>
       </div>
       <ul class="projects">
@@ -282,7 +281,8 @@
           <div class="panel" id="bluefish-detail"><div>
             <div class="detail">
               <p>I run BlueFish, which counts fish on the Columbia and Snake rivers. We run about 15 fish ladders on it for five organizations, and seven organizations use it altogether. I led the development for a lot of that, and I architected the AWS setup and the database along with the front end and back end.</p>
-              <p>A computer vision model identifies the fish and people review what it found, and I built that whole review side. I also got the data ingest from 15-minute timeouts down to 2 seconds.</p>
+              <p>A computer vision model identifies the fish and people review what it found, and I built that whole review side. The QC tools and the analyses that measure how well the model is doing are mine too, and we use them to decide when a site can count without a person checking it.</p>
+              <p>Data ingest used to hit a 15-minute timeout, and I got it down to 2 seconds.</p>
               <p class="tools">Python, React, Django, MySQL, AWS</p>
             </div>
           </div></div>
@@ -296,9 +296,24 @@
           </h3>
           <div class="panel" id="water-transactions-detail"><div>
             <div class="detail">
-              <p>Partner organizations across the Columbia Basin use this to keep track of their water transactions, along with habitat and water-quality data. I’m the lead developer, and I’ve worked on it since the first client testing, before it launched in 2022.</p>
-              <p>I designed the interface from start to finish and set the design standards it still uses. I also mapped the stream networks and brought in USGS stream and watershed data, so all of that sits in the same database as decades of transaction records.</p>
+              <p>Partner organizations across the Columbia Basin use this to keep track of their water transactions, along with habitat and water-quality data. As lead developer I have two engineers working with me, and I’ve been on it since the first client testing, before it launched in 2022.</p>
+              <p>I owned the UI and UX from start to finish and set the design standards it still uses. I modeled the stream networks and watershed data so they sit in the same database as decades of transaction records.</p>
               <p class="tools">React, Django, Leaflet, AWS</p>
+            </div>
+          </div></div>
+        </li>
+        <li id="river-data">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="river-data-detail">
+              <span class="toggle__text"><span class="toggle__name">Clackamas River Data System (CLADS)</span> Fisheries and environmental records for an electric utility</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="river-data-detail"><div>
+            <div class="detail">
+              <p>CLADS has been running since 2018 and holds more than 70 years of the utility’s fisheries data. I’ve redesigned parts of it since I joined, and I did a lot of the work of moving its database from SQL Server to MySQL.</p>
+              <p>I rebuilt the way new data comes in, and it runs on serverless AWS now.</p>
+              <p class="tools">MySQL, AWS Lambda, Amazon S3</p>
             </div>
           </div></div>
         </li>
