@@ -4,11 +4,14 @@
 
 Home: https://rohan-adla.vercel.app/
 
-- Spheros Environmental (formerly Four Peaks Environmental): Software Engineer IV. Technical lead on fisheries and environmental data platforms and their AWS architecture. Has built software with fisheries and water scientists for four years. Led the software work for the company's SOC 2 compliance. Lead developer on the National Fish and Wildlife Foundation's Columbia Basin water transactions system. Main point person for BlueFish, a platform that serves a partner company's computer-vision model for counting fish on the Columbia and Snake rivers. He built the workflow people use to review what the model finds.
+- Spheros Environmental (formerly Four Peaks Environmental): Software Engineer IV. Technical lead on fisheries and environmental data platforms and their AWS architecture. Has built software with fisheries and water scientists for four years. Led the software work for the company's SOC 2 compliance. Lead developer on the water transactions platform for the National Fish and Wildlife Foundation's Columbia Basin Water Transactions Program (CBWTP). Main point person for BlueFish, a platform that serves a partner company's computer-vision model for counting fish on the Columbia and Snake rivers. He built the workflow people use to review what the model finds.
 - Carnegie Mellon: team project fine-tuning scGPT with LoRA to predict gene expression in a lung tissue cell from the cells around it (he ran the fine-tuning study); multi-label ECG classification (https://github.com/rohan-ynwa/al-ecg-spectrogram-net).
 - Carnegie Mellon: team project on gene regulation from paired scATAC-seq and scRNA-seq data (he wrote the elastic-net step that narrows the candidate regions for each gene, and checked the results against known enhancers).
-- HexAI Lab, University of Pittsburgh: building an MRI segmentation pipeline; uncertainty estimation on a second project; evaluating and helping develop a medical AI agent. Two manuscripts in preparation.
+- Carnegie Mellon: audited an AI science agent by recomputing its analyses. Caught a residue-numbering error and found 8 of 9 cell-type labels wrong.
+- HexAI Lab, University of Pittsburgh: building an MRI segmentation pipeline; uncertainty estimation on a second project; testing a medical AI agent (its safety rules, its defenses against prompt injection, and whether the evidence it cites matches the papers) and helping design the fixes. Two manuscripts in preparation.
 - pwr-up, a powerlifting app he built, with a Claude agent that writes each week's review and answers training questions from open-access papers, quoting its sources. About five daily users: https://pwr-up.vercel.app
 - University of Massachusetts Amherst: BS Biology and BA Computer Science, May 2022.
+- Blanchard Lab, UMass Amherst (August to December 2021): bioinformatics research on new giant-virus genomes from forest ecosystems, in collaboration with the Max Planck Institute.
+- International Fund for Animal Welfare (internship, May to August 2021): ran a research project on the illegal online wildlife trade, with findings published in IFAW's annual report.
 
 Contact: rohanadla8@gmail.com · https://www.linkedin.com/in/rohan-adla · https://github.com/rohan-ynwa
