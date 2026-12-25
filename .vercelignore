@@ -1,0 +1,16 @@
+# Only the site itself goes up. Everything else (notes, mockups, screenshots, tools) stays here.
+/*
+!/index.html
+!/404.html
+!/robots.txt
+!/sitemap.xml
+!/llms.txt
+!/site.webmanifest
+!/vercel.json
+!/build.sh
+!/assets
+/assets/fonts/*
+!/assets/fonts/recia-var.woff2
+!/assets/fonts/schibsted-grotesk-var.woff2
+!/assets/fonts/schibsted-grotesk-OFL.txt
+.DS_Store

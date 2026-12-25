@@ -1,0 +1,131 @@
+/* Rohan Adla. One light palette, Recia for the name and headings, Schibsted Grotesk for the rest. */
+@font-face { font-family: "Schibsted Grotesk"; src: url(/assets/fonts/schibsted-grotesk-var.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Recia"; src: url(/assets/fonts/recia-var.woff2) format("woff2"); font-weight: 300 700; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --bg: #f6fafe;
+  --ink: #121417;
+  --accent: #9ed0ff;
+  --rule: #12141745;
+  --edge: max(clamp(20px, 2.8vw, 48px), (100% - 1500px) / 2); /* content stops growing at 1500px */
+  --display: "Recia", Georgia, serif;
+  --text: "Schibsted Grotesk", system-ui, sans-serif;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); scroll-behavior: smooth; scrollbar-color: var(--ink) var(--bg); -webkit-text-size-adjust: 100%; font-synthesis: none; }
+body { color: var(--ink); font: 400 1.0625rem/1.56 var(--text); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+::selection { background: var(--accent); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+p { text-wrap: pretty; }
+h2, .toggle__name { text-wrap: balance; }
+p + p { margin-top: .75em; }
+img, svg { display: block; }
+
+.skip { position: absolute; left: var(--edge); top: -80px; z-index: 2; background: var(--ink); color: var(--bg); padding: .75em 1.1em; border-radius: 6px; }
+.skip:focus { top: 8px; }
+
+/* Menu */
+.menu { display: flex; align-items: center; gap: clamp(1rem, 2.6vw, 2.4rem); height: 56px; padding: 0 var(--edge); }
+.menu a { padding: .6em 0; text-decoration: none; }
+.menu a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.menu a:last-child { margin-left: auto; }
+
+/* Opening */
+.hero { display: grid; grid-template-rows: auto 1fr; grid-template-columns: minmax(0, 1fr) auto; column-gap: 3vw; align-items: start; padding: clamp(20px, 5svh, 56px) var(--edge) 0; }
+h1 { font: 500 min(12.7vw, 26.4svh, 190px)/.95 var(--display); letter-spacing: -.035em; white-space: nowrap; margin-left: -.05em; }
+.portrait { position: relative; grid-column: 2; grid-row: 1 / 3; width: min(23vw, 42svh, 345px); }
+.portrait img { width: 100%; height: auto; clip-path: url(#cell); }
+.portrait svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.portrait use { fill: none; stroke: #12141726; stroke-width: 1px; }
+.intro { margin-top: 3.5svh; max-width: 39rem; }
+.lede { font-size: clamp(1.2rem, 1.65vw, 1.5rem); line-height: 1.32; font-weight: 500; letter-spacing: -.015em; }
+.now { margin-top: .5em; font-size: 1rem; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1.2rem; margin-top: .8em; }
+.links .button + .button { margin-left: -.5rem; }
+.links a:not(.button) { padding: .55em 0; }
+.button { display: inline-block; transition: background-color .15s, color .15s; background: var(--ink); color: var(--bg); font-weight: 600; font-size: 1rem; line-height: 1.2; text-decoration: none; padding: .75em 1.1em; border-radius: 6px; }
+.button:hover { background: var(--accent); color: var(--ink); }
+.button--line { background: none; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.button:active { transform: translateY(1px); }
+
+/* The two moving bands: cells above the work, fish above the river projects */
+.band { position: relative; height: min(25svh, 230px); margin-top: 5svh; }
+#work .band { margin-top: clamp(80px, 14svh, 140px); }
+#work .band + .group { margin-top: 24px; }
+.band canvas { position: absolute; left: 0; top: 0; pointer-events: none; }
+
+/* Work, grouped by skill */
+#work, #about { scroll-margin-top: 40px; } /* leaves some air above the heading */
+.projects > li { scroll-margin-top: 24px; }
+.group { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 4vw; align-items: baseline; padding: 0 var(--edge); margin-top: clamp(72px, 13svh, 128px); }
+h2 { font: 520 clamp(2.1rem, 3.5vw, 3.25rem)/1.05 var(--display); letter-spacing: -.025em; }
+.when { font-size: 1rem; line-height: 1.4; margin-top: .5em; font-weight: 600; }
+.role { max-width: 25rem; margin-top: .9em; }
+.projects { list-style: none; }
+.projects > li + li { border-top: 1px solid var(--rule); }
+.projects > li:first-child .toggle { padding-top: .35rem; }
+.toggle { appearance: none; border: 0; background: none; color: inherit; cursor: pointer; width: 100%; display: flex; align-items: center; gap: 1.1rem; padding: 1rem 0; text-align: left; font: 400 1.02rem/1.4 var(--text); }
+.toggle:focus-visible { outline-offset: -3px; }
+.toggle__text { flex: 1; align-self: baseline; } /* lets the first project share a baseline with its section heading */
+.toggle__name { display: block; font: 520 clamp(1.45rem, 2.1vw, 1.95rem)/1.15 var(--display); letter-spacing: -.01em; margin-bottom: .2rem; }
+.toggle__icon { width: 84px; flex: none; }
+.toggle__sign { position: relative; flex: none; width: 34px; height: 34px; border: 2px solid var(--ink); border-radius: 50%; transition: background-color .15s; }
+.toggle__sign::before, .toggle__sign::after { content: ""; position: absolute; left: 9px; top: 14px; width: 12px; height: 2px; background: var(--ink); transition: transform .3s var(--ease); }
+.toggle__sign::after { transform: rotate(90deg); }
+.toggle[aria-expanded="true"] .toggle__sign { background: var(--accent); }
+.toggle[aria-expanded="true"] .toggle__sign::after { transform: none; }
+@media (hover: hover) { .toggle:hover .toggle__sign { background: var(--accent); } }
+
+.detail { padding: .1rem 3rem 1.8rem 0; max-width: 41rem; }
+.detail .button { margin-top: 1.1em; }
+.tools { font-size: .95rem; margin-top: .8em; }
+.tools a { margin-left: .9em; }
+
+/* Without JavaScript every project is open and the signs are hidden */
+.panel > div { overflow: hidden; }
+html:not(.js) .toggle { cursor: default; }
+html:not(.js) :is(.toggle__sign, .band) { display: none; }
+/* Opens a little slower than it closes, and the text fades with the height */
+.js .panel { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .24s var(--ease), visibility 0s .24s; }
+.js .panel > div { opacity: 0; transition: opacity .16s; }
+.js .panel.is-open { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows .38s var(--ease); }
+.js .panel.is-open > div { opacity: 1; transition: opacity .3s .06s; }
+
+/* About and contact */
+.about { padding-bottom: 18svh; }
+.about__text { padding-top: .5rem; max-width: 38rem; }
+.contact { margin-top: 1.6em; }
+.mail { display: inline-block; font-weight: 650; font-size: clamp(1.3rem, 2.4vw, 2.3rem); line-height: 1.2; letter-spacing: -.03em; text-underline-offset: .26em; }
+
+.missing { padding: 12vh var(--edge); }
+.missing h1 { font-size: clamp(2.8rem, 9vw, 8rem); white-space: normal; }
+.missing p { margin-top: 1.2em; }
+
+@media (max-width: 760px) {
+  .menu { height: 52px; justify-content: space-between; }
+  .menu a:last-child { margin: 0; }
+  h1 { font-size: 17.2vw; grid-column: 1 / 3; }
+  .portrait { grid-column: 1; grid-row: 2; width: 44vw; margin-top: 16px; }
+  .intro { grid-column: 1 / 3; grid-row: 3; }
+  /* Buttons on one line, LinkedIn and GitHub on the next */
+  .intro .links::before { content: ""; order: 1; flex-basis: 100%; }
+  .intro .links a:not(.button) { order: 2; }
+  .band { height: 150px; }
+  .group { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .toggle__icon { width: 68px; }
+  .detail { padding-right: .3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .panel, .js .panel > div, .js .panel.is-open > div, .js .panel.is-open, .toggle__sign, .toggle__sign::before, .toggle__sign::after, .button { transition: none; }
+}
+@media print {
+  .band, .menu, .toggle__sign { display: none; }
+  .js .panel { display: block; visibility: visible; }
+  .js .panel > div { opacity: 1; }
+}

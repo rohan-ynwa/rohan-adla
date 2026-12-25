@@ -1,0 +1,13 @@
+.DS_Store
+.vercel
+.env*
+.gstack/
+# Working notes and mockups
+/CLAUDE.md
+/DESIGN.md
+/_concepts/
+/_review/
+# Only the open-licensed font is kept here. build.sh downloads Recia
+/assets/fonts/*
+!/assets/fonts/schibsted-grotesk-var.woff2
+!/assets/fonts/schibsted-grotesk-OFL.txt
