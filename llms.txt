@@ -4,10 +4,10 @@
 
 Home: https://rohan-adla.vercel.app/
 
-- Spheros Environmental (formerly Four Peaks Environmental): Software Engineer IV. Technical lead on fisheries and environmental data platforms and their AWS architecture. Has built software with fisheries and water scientists for four years. Led the software work for the company's SOC 2 compliance. Lead developer on the National Fish and Wildlife Foundation's Columbia Basin water transactions system. Main point person for BlueFish, a platform that serves a partner company's computer-vision model for counting fish on the Columbia and Snake rivers, with a human-in-the-loop review workflow he built.
+- Spheros Environmental (formerly Four Peaks Environmental): Software Engineer IV. Technical lead on fisheries and environmental data platforms and their AWS architecture. Has built software with fisheries and water scientists for four years. Led the software work for the company's SOC 2 compliance. Lead developer on the National Fish and Wildlife Foundation's Columbia Basin water transactions system. Main point person for BlueFish, a platform that serves a partner company's computer-vision model for counting fish on the Columbia and Snake rivers. He built the workflow people use to review what the model finds.
 - Carnegie Mellon: team project fine-tuning scGPT with LoRA to predict gene expression in a lung tissue cell from the cells around it (he ran the fine-tuning study); multi-label ECG classification (https://github.com/rohan-ynwa/al-ecg-spectrogram-net).
 - Carnegie Mellon: team project on gene regulation from paired scATAC-seq and scRNA-seq data (he wrote the elastic-net step that narrows the candidate regions for each gene, and checked the results against known enhancers).
-- HexAI Lab, University of Pittsburgh: building an MRI segmentation pipeline; uncertainty estimation, where he owns the manuscript writing; evaluating and helping develop a medical AI agent. Two manuscripts in preparation.
+- HexAI Lab, University of Pittsburgh: building an MRI segmentation pipeline; uncertainty estimation on a second project; evaluating and helping develop a medical AI agent. Two manuscripts in preparation.
 - pwr-up, a powerlifting app he built, with a Claude agent that writes each week's review and answers training questions from open-access papers, quoting its sources. About five daily users: https://pwr-up.vercel.app
 - University of Massachusetts Amherst: BS Biology and BA Computer Science, May 2022.
 

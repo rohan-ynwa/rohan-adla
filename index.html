@@ -99,9 +99,9 @@
           </h3>
           <div class="panel" id="pwr-up-detail"><div>
             <div class="detail">
-              <p>pwr-up is a powerlifting app I built end to end, and about five people use it every day. Lifters log their sets at the gym, even offline, and everything lands in a Google spreadsheet their coach can edit.</p>
-              <p>Once a week a Claude agent reads the numbers and suggests changes, and the lifter decides what to keep. Every change to the agent is checked against 60 test weeks before it ships.</p>
-              <p>Lifters can also ask it training questions. It looks for the answer in open‑access papers and quotes the passages it used.</p>
+              <p>I built pwr-up end to end, and about five people use it every day. Lifters log their sets at the gym, even offline, and the numbers go into a Google spreadsheet that their coach can edit.</p>
+              <p>Once a week a Claude agent reads the week’s training and suggests changes. The lifter decides what to keep. I check every change to the agent against 60 test weeks before releasing it.</p>
+              <p>Lifters can ask it training questions too, and it answers from open‑access papers and quotes the passages it used.</p>
               <p class="tools">React, Node.js, Claude</p>
               <a class="button" href="https://pwr-up.vercel.app">Open pwr-up</a>
             </div>
@@ -110,14 +110,13 @@
         <li id="medical-agent">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="medical-agent-detail">
-              <span class="toggle__text"><span class="toggle__name">Medical AI agent</span> Evaluation and development at the HexAI Lab, University of Pittsburgh</span>
+              <span class="toggle__text"><span class="toggle__name">Medical AI agent</span> Research at the HexAI Lab, University of Pittsburgh</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="medical-agent-detail"><div>
             <div class="detail">
-              <p>With the HexAI Lab, I evaluate a medical AI agent and help develop it.</p>
-              <p>A manuscript is in preparation, one of two I’m working on with the lab.</p>
+              <p>I evaluate the agent and help develop it. We have a manuscript in preparation, one of two I’m working on with the lab.</p>
             </div>
           </div></div>
         </li>
@@ -138,8 +137,8 @@
           </h3>
           <div class="panel" id="scgpt-detail"><div>
             <div class="detail">
-              <p>With Vania Halim and Dylan Setiawan, I worked on a model that predicts gene expression in a lung tissue cell from the cells around it. I ran the fine‑tuning study.</p>
-              <p>I added rank-8 LoRA to scGPT’s receiver encoder, and it beat frozen features in every seed I ran. Two controls of the same size didn’t, so the gain wasn’t just extra capacity.</p>
+              <p>I worked on this with Vania Halim and Dylan Setiawan at Carnegie Mellon, and I ran the fine‑tuning study.</p>
+              <p>I added rank-8 LoRA to scGPT’s receiver encoder, and it beat frozen features in every seed I ran. Two controls of the same size didn’t, which rules out extra capacity as the reason.</p>
               <p class="tools">PyTorch, LoRA, Terraform, Nextflow</p>
             </div>
           </div></div>
@@ -153,8 +152,7 @@
           </h3>
           <div class="panel" id="gene-regulation-detail"><div>
             <div class="detail">
-              <p>This was a team project at Carnegie Mellon. We used paired scATAC-seq and scRNA-seq data to look for the stretches of open DNA that control each gene.</p>
-              <p>I wrote the step that narrows about 178 candidate regions per gene to about 22, and I checked what was left against known enhancers.</p>
+              <p>This was a team project at Carnegie Mellon using paired scATAC-seq and scRNA-seq data. I wrote the step that narrows about 178 candidate regions per gene to about 22, and I checked what was left against known enhancers.</p>
               <p class="tools">Python, Scanpy, elastic net</p>
             </div>
           </div></div>
@@ -168,8 +166,7 @@
           </h3>
           <div class="panel" id="ecg-detail"><div>
             <div class="detail">
-              <p>It labels 20 cardiac conditions from a 12-lead ECG. I turned 12,334 recordings into wavelet spectrograms and adapted a pretrained ResNet-18 to take all 12 channels.</p>
-              <p>The data is split by patient, so the same person is never in both training and testing.</p>
+              <p>I turned 12,334 recordings into wavelet spectrograms and adapted a pretrained ResNet-18 to take all 12 channels. The data is split by patient, so the same person is never in both training and testing.</p>
               <p class="tools">PyTorch, ResNet-18<a href="https://github.com/rohan-ynwa/al-ecg-spectrogram-net">Read the code</a></p>
             </div>
           </div></div>
@@ -183,8 +180,7 @@
           </h3>
           <div class="panel" id="mri-detail"><div>
             <div class="detail">
-              <p>For one of the lab’s projects, I’m building the pipeline that segments MRI scans.</p>
-              <p>On a second project I own the uncertainty estimation, which shows how sure a model is of its answer. I also own the manuscript writing for it, and that manuscript is in preparation.</p>
+              <p>On one of the lab’s projects I’m building the pipeline that segments MRI scans, and on a second one I own the uncertainty estimation, which shows how sure a model is of its answer. The lab is writing a manuscript on the second one together, and I’m part of that.</p>
             </div>
           </div></div>
         </li>
@@ -198,7 +194,7 @@
         <h2 id="production">Production software</h2>
         <p class="when">Spheros Environmental, 2022 to present</p>
         <div class="role">
-          <p>I’ve built software with fisheries and water scientists for four years. As technical lead on our fisheries and environmental data platforms, I also design their AWS architecture.</p>
+          <p>I’ve built software with fisheries and water scientists for four years. As technical lead on our fisheries and environmental data platforms, I design their AWS architecture.</p>
           <p>I led the software work for the company’s SOC 2 compliance.</p>
         </div>
       </div>
@@ -212,8 +208,8 @@
           </h3>
           <div class="panel" id="bluefish-detail"><div>
             <div class="detail">
-              <p>BlueFish serves a partner company’s computer-vision model that counts fish on the Columbia and Snake rivers, and people review what it finds. I built that review workflow and moved the app from Django templates to React.</p>
-              <p>Its data ingest used to time out at 15 minutes. I got it down to 2 seconds.</p>
+              <p>BlueFish serves a partner company’s fish-counting model, and people review what it finds. I built that review workflow and moved the app from Django templates to React.</p>
+              <p>I also cut its data ingest from 15-minute timeouts to 2 seconds.</p>
               <p class="tools">React, Django, AWS</p>
             </div>
           </div></div>
@@ -221,13 +217,13 @@
         <li id="water-transactions">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="water-transactions-detail">
-              <span class="toggle__text"><span class="toggle__name">Water transactions</span> The system for Columbia Basin water transactions</span>
+              <span class="toggle__text"><span class="toggle__name">Water transactions</span> A Columbia Basin system for the National Fish and Wildlife Foundation</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="water-transactions-detail"><div>
             <div class="detail">
-              <p>The National Fish and Wildlife Foundation and its partner organizations run their Columbia Basin water transactions on this system. I’m the lead developer, and I worked on it through its 2022 launch, from the first client testing onward.</p>
+              <p>The foundation’s partner organizations use this system for their water transactions across the basin. I’m the lead developer. I worked on it through its 2022 launch, from the first client testing onward.</p>
               <p class="tools">Django, React, AWS</p>
             </div>
           </div></div>
