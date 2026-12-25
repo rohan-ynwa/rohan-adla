@@ -150,16 +150,16 @@
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="pwr-up-detail">
               <svg class="toggle__icon" viewBox="0 0 80 40" aria-hidden="true"><rect width="80" height="40" rx="8" fill="#D4B8CC"/><g transform="translate(8 6) scale(.8)"><path d="M3 15Q40 23 77 15" fill="none" stroke="#1A1418" stroke-width="3.5" stroke-linecap="round"/><g fill="#1A1418"><rect x="13" y="4" width="8.5" height="27" rx="2.5" transform="rotate(9 17.2 17.5)"/><rect x="23" y="9.5" width="5" height="17" rx="2" transform="rotate(8 25.5 18)"/><rect x="58.5" y="4" width="8.5" height="27" rx="2.5" transform="rotate(-9 62.8 17.5)"/><rect x="52" y="9.5" width="5" height="17" rx="2" transform="rotate(-8 54.5 18)"/></g></g></svg>
-              <span class="toggle__text"><span class="toggle__name">pwr-up</span> A powerlifting app with an AI agent that reviews each week</span>
+              <span class="toggle__text"><span class="toggle__name">pwr-up</span> Powerlifting app with a weekly AI review</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="pwr-up-detail"><div>
             <div class="detail">
-              <p>I built pwr-up end to end, and about five people use it every day. Lifters log their sets at the gym, even with no signal, and the app syncs them to a Google spreadsheet that their coach can edit. Its 112 unit tests run in CI on every pull request.</p>
-              <p>Once a week a Claude agent reads the week’s training and suggests changes. Its tools are read‑only, so it can’t edit the plan, and the lifter approves or rejects what it suggests. Before that, a code check drops any suggestion that doesn’t quote a number from the log.</p>
-              <p>I check every change to the agent against 60 test weeks before releasing it. I also built a trace viewer that prints a review as a transcript, with each tool call and what the check removed. Prompt caching halved the cost of a review.</p>
-              <p>Lifters can ask it training questions too, and it answers from open‑access papers. Each citation has to quote its passage word for word or the answer is held back, and it declines questions the papers can’t answer.</p>
+              <p>pwr-up is a training log for powerlifting that I built end to end, and about five people use it every day. You log your sets at the gym, with or without signal, and they sync to a Google spreadsheet your coach can edit. There are 112 unit tests that run in CI on every pull request.</p>
+              <p>Once a week a Claude agent goes through your training and suggests changes, which you can approve or reject. It only has read-only tools, so it can’t touch the plan itself. There’s also a check in the code that throws out any suggestion that doesn’t quote a number from your log.</p>
+              <p>When I change the agent I run it against 60 test weeks before it goes out. I also made a trace viewer so I can read a review back as a transcript and see each tool call and what the check threw out. Prompt caching cut the cost of a review in half.</p>
+              <p>You can ask it training questions too. It answers from open‑access papers and has to quote the passage word for word, otherwise the answer is held back, and if the papers don’t cover something it won’t answer.</p>
               <p class="tools">React, Node.js, Claude</p>
               <a class="button" href="https://pwr-up.vercel.app">Open pwr-up</a>
             </div>
@@ -168,27 +168,27 @@
         <li id="medical-agent">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="medical-agent-detail">
-              <span class="toggle__text"><span class="toggle__name">Medical AI agent</span> Research at the HexAI Lab, University of Pittsburgh</span>
+              <span class="toggle__text"><span class="toggle__name">Medical AI agent</span> HexAI Lab, University of Pittsburgh</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="medical-agent-detail"><div>
             <div class="detail">
-              <p>I test the agent’s safety rules and its defenses against prompt injection, and I check whether the evidence it cites matches the papers. I also help design the fixes, as a co‑author on the manuscript in preparation.</p>
+              <p>I test the safety rules and the prompt-injection defenses on an agent the lab is building. I also check what it says against the papers it cites to see if they back it up, and I’m helping design the fixes. There’s a manuscript in preparation that I’m a co‑author on.</p>
             </div>
           </div></div>
         </li>
         <li id="agent-audit">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="agent-audit-detail">
-              <span class="toggle__text"><span class="toggle__name">Auditing an AI science agent</span> Recomputing an agent’s protein and gene expression analyses</span>
+              <span class="toggle__text"><span class="toggle__name">Auditing an AI science agent</span> Class project at Carnegie Mellon</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="agent-audit-detail"><div>
             <div class="detail">
-              <p>For a course at Carnegie Mellon I ran analyses through an AI agent, then recomputed the results myself to see what it got wrong.</p>
-              <p>I caught a residue‑numbering error that would have misplaced every structural measurement. The agent had also labeled 8 of 9 cell types wrong, because it only looked for markers among the most variable genes.</p>
+              <p>For a generative AI class I ran protein-structure and gene expression analyses through an AI agent, and then redid them myself to check its work. It had 8 of the 9 cell types labeled wrong because it only looked for markers in the most variable genes.</p>
+              <p>There was also an error in how the residues were numbered, and if I hadn’t caught it every structural measurement would have been in the wrong place.</p>
               <p class="tools">Claude, OpenScience</p>
             </div>
           </div></div>
@@ -204,14 +204,14 @@
         <li id="scgpt">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="scgpt-detail">
-              <span class="toggle__text"><span class="toggle__name">Fine-tuning scGPT</span> Predicting gene expression in a lung cell from its neighbors</span>
+              <span class="toggle__text"><span class="toggle__name">Fine-tuning scGPT</span> Team project on gene expression in lung tissue</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="scgpt-detail"><div>
             <div class="detail">
-              <p>I worked on this with Vania Halim and Dylan Setiawan at Carnegie Mellon, and I ran the fine‑tuning study.</p>
-              <p>I added rank-8 LoRA to scGPT’s receiver encoder, and it beat frozen features in every seed I ran. Two controls of the same size didn’t, which rules out extra capacity as the reason.</p>
+              <p>I did this with Vania Halim and Dylan Setiawan at Carnegie Mellon. The model predicts gene expression in a lung cell from the cells around it, and my part was the fine‑tuning study.</p>
+              <p>I fine‑tuned scGPT’s receiver encoder with rank-8 LoRA and it beat the frozen version in every seed I ran. I also ran two controls of the same size to see if the extra capacity explained it, and neither of them beat the frozen version.</p>
               <p class="tools">Python, PyTorch, LoRA, Terraform, Nextflow</p>
             </div>
           </div></div>
@@ -219,13 +219,13 @@
         <li id="gene-regulation">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="gene-regulation-detail">
-              <span class="toggle__text"><span class="toggle__name">Gene regulation</span> Finding which open DNA controls each gene</span>
+              <span class="toggle__text"><span class="toggle__name">Gene regulation</span> Team project with single-cell data</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="gene-regulation-detail"><div>
             <div class="detail">
-              <p>This was a team project at Carnegie Mellon using paired scATAC-seq and scRNA-seq data. I wrote the step that narrows about 178 candidate regions per gene to about 22, and I checked what was left against known enhancers.</p>
+              <p>Our team at Carnegie Mellon used paired scATAC-seq and scRNA-seq data to look for the stretches of open DNA that control each gene. I wrote the step that cuts the candidates from about 178 regions per gene to about 22, and then I checked the ones that were left against known enhancers.</p>
               <p class="tools">Python, Scanpy, elastic net</p>
             </div>
           </div></div>
@@ -233,13 +233,13 @@
         <li id="ecg">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="ecg-detail">
-              <span class="toggle__text"><span class="toggle__name">ECG classifier</span> Labeling 20 heart conditions from a 12-lead ECG</span>
+              <span class="toggle__text"><span class="toggle__name">ECG classifier</span> 20 heart conditions from a 12-lead ECG</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="ecg-detail"><div>
             <div class="detail">
-              <p>I turned 12,334 recordings into wavelet spectrograms and adapted a pretrained ResNet-18 to take all 12 channels. The data is split by patient, so the same person is never in both training and testing.</p>
+              <p>I turned 12,334 recordings into wavelet spectrograms so I could use a pretrained ResNet-18 on them, and I changed the network to take all 12 leads. I split the data by patient so the same person can’t end up in both training and testing.</p>
               <p class="tools">Python, PyTorch, ResNet-18<a href="https://github.com/rohan-ynwa/al-ecg-spectrogram-net">Read the code</a></p>
             </div>
           </div></div>
@@ -247,13 +247,13 @@
         <li id="mri">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="mri-detail">
-              <span class="toggle__text"><span class="toggle__name">MRI segmentation and uncertainty</span> Medical research at the HexAI Lab, University of Pittsburgh</span>
+              <span class="toggle__text"><span class="toggle__name">MRI segmentation and uncertainty</span> HexAI Lab, University of Pittsburgh</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="mri-detail"><div>
             <div class="detail">
-              <p>On one of the lab’s projects I’m building the pipeline that segments MRI scans, and on a second one I own the uncertainty estimation, which shows how sure a model is of its answer. The lab and I are writing the manuscript for that one.</p>
+              <p>At the lab I’m building the pipeline that segments the MRI scans for one project. On another one I own the uncertainty estimation, so you can see how sure the model is about an answer. The rest of the lab and I are writing that manuscript together.</p>
             </div>
           </div></div>
         </li>
@@ -267,23 +267,23 @@
         <h2 id="production">Production software</h2>
         <p class="when">Spheros Environmental, 2022 to present</p>
         <div class="role">
-          <p>I’ve built software with fisheries and water scientists for four years. As technical lead on our fisheries and environmental data platforms, I design their AWS architecture.</p>
-          <p>I led the software work for the company’s SOC 2 compliance.</p>
+          <p>I’ve spent four years building software with fisheries and water scientists, and I’m the technical lead on our fisheries and environmental data platforms. I design the AWS architecture for them too.</p>
+          <p>I also led the software work for the company’s SOC 2 compliance.</p>
         </div>
       </div>
       <ul class="projects">
         <li id="bluefish">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="bluefish-detail">
-              <span class="toggle__text"><span class="toggle__name">BlueFish</span> Counting fish on the Columbia and Snake rivers</span>
+              <span class="toggle__text"><span class="toggle__name">BlueFish</span> Computer vision platform for counting fish</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="bluefish-detail"><div>
             <div class="detail">
-              <p>BlueFish serves a partner company’s fish-counting model, and people review what it finds. I built that review workflow and moved the app from Django templates to React.</p>
-              <p>I also cut its data ingest from 15-minute timeouts to 2 seconds.</p>
-              <p class="tools">Python, React, Django, AWS</p>
+              <p>I run BlueFish, which counts fish on the Columbia and Snake rivers. We run about 15 fish ladders on it for five organizations, and seven organizations use it altogether. I led the development for a lot of that, and I architected the AWS setup and the database along with the front end and back end.</p>
+              <p>A computer vision model identifies the fish and people review what it found, and I built that whole review side. I also got the data ingest from 15-minute timeouts down to 2 seconds.</p>
+              <p class="tools">Python, React, Django, MySQL, AWS</p>
             </div>
           </div></div>
         </li>
@@ -296,8 +296,9 @@
           </h3>
           <div class="panel" id="water-transactions-detail"><div>
             <div class="detail">
-              <p>The program’s partner organizations use this platform for their water transactions across the basin. I’m the lead developer. I worked on it through its 2022 launch, from the first client testing onward.</p>
-              <p class="tools">Django, React, AWS</p>
+              <p>Partner organizations across the Columbia Basin use this to keep track of their water transactions, along with habitat and water-quality data. I’m the lead developer, and I’ve worked on it since the first client testing, before it launched in 2022.</p>
+              <p>I designed the interface from start to finish and set the design standards it still uses. I also mapped the stream networks and brought in USGS stream and watershed data, so all of that sits in the same database as decades of transaction records.</p>
+              <p class="tools">React, Django, Leaflet, AWS</p>
             </div>
           </div></div>
         </li>
@@ -310,8 +311,8 @@
       <h2 id="earlier">Earlier research</h2>
     </div>
     <div class="about__text">
-      <p>In fall 2021 I worked in the Blanchard Lab at UMass Amherst on new giant‑virus genomes from forest ecosystems, in collaboration with the Max Planck Institute.</p>
-      <p>The summer before, I was an intern at the International Fund for Animal Welfare and ran a research project on the illegal online wildlife trade. The findings were published in IFAW’s annual report.</p>
+      <p>In fall 2021 I worked in the Blanchard Lab at UMass Amherst on new giant‑virus genomes from forest ecosystems. It was a collaboration with the Max Planck Institute.</p>
+      <p>The summer before that I interned at the International Fund for Animal Welfare, where I ran a research project on the illegal wildlife trade online. The findings were published in their annual report.</p>
     </div>
   </section>
 
@@ -320,8 +321,8 @@
       <h2 id="about-title">About</h2>
     </div>
     <div class="about__text">
-      <p>I finished an MS in computational biology at Carnegie Mellon in December 2026. Before that I studied biology and computer science at UMass Amherst.</p>
-      <p>I write Python, TypeScript, SQL and R, and I work with PyTorch, scikit‑learn, Scanpy, React, Django, Docker and AWS.</p>
+      <p>I finished my MS in computational biology at Carnegie Mellon in December 2026, and before that I studied biology and computer science at UMass Amherst.</p>
+      <p>I write Python, TypeScript, SQL and R. For models I use PyTorch, scikit‑learn and Scanpy, and for software I use React, Django, Docker and AWS.</p>
       <div class="contact" id="contact">
         <a class="mail" href="mailto:rohanadla8@gmail.com">rohanadla8@gmail.com</a>
         <p class="links"><a data-config="calendly" href="https://calendly.com/rohanadla8/30min">Book a time</a><a href="https://www.linkedin.com/in/rohan-adla">LinkedIn</a><a href="https://github.com/rohan-ynwa">GitHub</a></p>
