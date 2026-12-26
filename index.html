@@ -155,7 +155,21 @@
           </h3>
           <div class="panel" id="medical-agent-detail"><div>
             <div class="detail">
-              <p>I work on the evidence retrieval and the safety side of an agent the lab is building. I test it, and I’ve designed and built fixes for what I found. The first paper is in preparation, and I’m a co‑author on it.</p>
+              <p>I work on the evidence retrieval and safety of an AI agent the lab is building, which has meant testing it and then designing and building fixes for what I found. The first paper is in preparation and I’m a co‑author on it.</p>
+            </div>
+          </div></div>
+        </li>
+        <li id="agent-audit">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="agent-audit-detail">
+              <span class="toggle__text"><span class="toggle__name">AI agents for single-cell analysis</span> Generative AI for Biomedicine, Carnegie Mellon</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="agent-audit-detail"><div>
+            <div class="detail">
+              <p>For my Generative AI for Biomedicine class at Carnegie Mellon I had an AI agent analyze single-cell and spatial gene expression data, and then I redid the analysis myself to check its work. It labeled most of the immune cell types wrong, which I traced back to how it was picking marker genes.</p>
+              <p class="tools">Claude, OpenScience</p>
             </div>
           </div></div>
         </li>
@@ -169,25 +183,10 @@
           </h3>
           <div class="panel" id="pwr-up-detail"><div>
             <div class="detail">
-              <p>pwr-up is a training log for powerlifters that I built from scratch, and about five people use it every day. You log your sets on your phone, even if the gym has no signal, and it all goes into a Google spreadsheet your coach can edit.</p>
-              <p>Every week a Claude agent reads your training and suggests changes, and you decide which ones to keep. It can’t edit your plan, and if it can’t point to a number in your log the suggestion gets dropped. You can also ask it training questions and it answers from published papers, with the quote it used. I run it against 60 test weeks before any change goes out.</p>
+              <p>pwr-up is a full-stack training app I built for powerlifters, where you log your sets on your phone with or without signal and everything syncs to a Google spreadsheet your coach can edit.</p>
+              <p>A Claude agent reviews your training every week and suggests changes for you to approve, and you can also ask it training questions, which it answers from published papers and quotes the source. I built the tools the agent uses, the retrieval behind its answers and the evaluation set I run before changing anything.</p>
               <p class="tools">React, Node.js, Claude</p>
               <a class="button" href="https://pwr-up.vercel.app" rel="noreferrer noopener">Open pwr-up</a>
-            </div>
-          </div></div>
-        </li>
-        <li id="agent-audit">
-          <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="agent-audit-detail">
-              <span class="toggle__text"><span class="toggle__name">Auditing an AI science agent</span> Checking an AI agent’s biology work</span>
-              <span class="toggle__sign" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="panel" id="agent-audit-detail"><div>
-            <div class="detail">
-              <p class="credit">Class project at Carnegie Mellon</p>
-              <p>For a class at Carnegie Mellon I gave an AI agent some protein and single-cell analyses to do, then redid them myself to see if it got them right. It got 8 of the 9 cell types wrong. It also had the protein numbered wrong, which would have thrown off every structural measurement after that.</p>
-              <p class="tools">Claude, OpenScience</p>
             </div>
           </div></div>
         </li>
@@ -212,9 +211,8 @@
           </h3>
           <div class="panel" id="bluefish-detail"><div>
             <div class="detail">
-              <p>BlueFish counts fish on the Columbia and Snake rivers, and it’s deployed at federal and regional hydroelectric projects across the Pacific Northwest. A computer vision model identifies the fish and people review what it found.</p>
-              <p>It was there before I joined, but I’ve remade a lot of it since then and I run it now. I redesigned the UI and UX and moved the front end to React. Behind that I re-architected the core of the back end and the cloud setup on AWS, and optimized both along the way.</p>
-              <p>I built the review workflow, along with the QC tools and the analyses that measure how well the model is doing, and we use those to decide when a site can count without a person checking it. A reviewer covers 16 hours of fish passage in about 20 minutes a day.</p>
+              <p>BlueFish is the platform used to count fish at hydroelectric dams on the Columbia and Snake rivers, where a computer vision model identifies the fish and people review what it found. I run it now, and since joining I have redesigned the UI and UX, moved the front end to React and re-architected the core of the back end and the AWS setup.</p>
+              <p>I also built the workflow people use to review the model’s predictions, and a reviewer can get through 16 hours of fish passage in about 20 minutes with it. The QC tools and Python analyses we use to measure the model and decide when a site can run on its own are my work as well.</p>
               <p class="tools">Python, React, Django, MySQL, AWS</p>
             </div>
           </div></div>
@@ -229,7 +227,7 @@
           <div class="panel" id="water-transactions-detail"><div>
             <div class="detail">
               <p class="credit">For the National Fish and Wildlife Foundation’s Columbia Basin Water Transactions Program</p>
-              <p>The Columbia Basin Water Transactions Program pays to keep water in rivers for fish, and this is where its partners keep track of all of it. I’m the lead developer with two engineers working with me, and I’ve been on it since before it launched in 2022. I designed the whole UI, and I put the stream and watershed data in the same database as decades of transaction records.</p>
+              <p>State, local and tribal agencies and nonprofits across the Columbia Basin use this platform to manage their water transactions along with habitat and water-quality data. I’m the lead developer and work on it with two other engineers. I designed the UI and UX, and modeled the stream networks and watershed data so they sit in the same database as decades of transaction records.</p>
               <p class="tools">React, Django, Leaflet, AWS<a href="https://www.nfwf.org/programs/columbia-basin-water-transactions-program/columbia-basin-water-transactions-program-2025" rel="noreferrer noopener">About the program</a></p>
             </div>
           </div></div>
@@ -243,7 +241,7 @@
           </h3>
           <div class="panel" id="river-data-detail"><div>
             <div class="detail">
-              <p>CLADS holds more than 70 years of fisheries data and has been running since 2018. I did a lot of the move from SQL Server to MySQL, and I rebuilt how new data comes in so it runs on serverless AWS now.</p>
+              <p>CLADS is a data system for the Clackamas River that holds more than 70 years of fisheries and environmental records. I have redesigned parts of it since I joined, did a lot of the migration from SQL Server to MySQL, and rebuilt the data pipeline that brings in new records so that it runs on serverless AWS.</p>
               <p class="tools">MySQL, AWS Lambda, Amazon S3</p>
             </div>
           </div></div>
@@ -268,7 +266,7 @@
           <div class="panel" id="scgpt-detail"><div>
             <div class="detail">
               <p class="credit">Team project at Carnegie Mellon</p>
-              <p>This was a class project with Vania Halim and Dylan Setiawan. We wanted to predict which genes a lung cell turns on by looking at the cells around it, and I did the fine‑tuning. I used LoRA on part of scGPT and it beat the frozen model every time I ran it. I also ran two controls of the same size to check it wasn’t just from adding more parameters, and neither of those beat it.</p>
+              <p>scGPT is a foundation model for single-cell data, and in this project with Vania Halim and Dylan Setiawan we used it to predict gene expression in a lung cell from the cells around it. I did the fine‑tuning with LoRA in PyTorch, and the fine‑tuned model did better than the frozen one.</p>
               <p class="tools">Python, PyTorch, LoRA, Terraform, Nextflow</p>
             </div>
           </div></div>
@@ -283,7 +281,7 @@
           <div class="panel" id="gene-regulation-detail"><div>
             <div class="detail">
               <p class="credit">Team project at Carnegie Mellon</p>
-              <p>Our team wanted to know which stretches of open DNA control which genes, using single-cell data. There are about 178 candidates per gene, and I wrote the step that gets that down to about 22. Then I checked those against enhancers that are already known.</p>
+              <p>Our team used single-cell ATAC and RNA sequencing data to find the regions of open DNA that regulate each gene. I built the step that narrows down the candidate regions for each gene, and then checked the ones that were left against known enhancers.</p>
               <p class="tools">Python, Scanpy, elastic net</p>
             </div>
           </div></div>
@@ -297,7 +295,7 @@
           </h3>
           <div class="panel" id="ecg-detail"><div>
             <div class="detail">
-              <p>This one reads a 12-lead ECG and labels 20 heart conditions. I turned 12,334 recordings into images so I could use a ResNet-18 that was already trained on pictures, and I changed it to take all 12 leads. Each patient is only in training or testing, so the model never gets tested on someone it has already seen.</p>
+              <p>This is a deep learning model in PyTorch that detects 20 heart conditions from a 12-lead ECG. I turned the raw signals into spectrograms so I could use a ResNet-18 that was pretrained on images, and changed the network to take all 12 leads at once.</p>
               <p class="tools">Python, PyTorch, ResNet-18<a href="https://github.com/rohan-ynwa/al-ecg-spectrogram-net" rel="noreferrer noopener">Read the code</a></p>
             </div>
           </div></div>
