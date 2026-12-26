@@ -1,6 +1,6 @@
 # Rohan Adla
 
-> Software engineer on the edge of biology and technology. He builds software and AI for scientists, from salmon to single cells. He works at Spheros Environmental and has an MS in computational biology from Carnegie Mellon (December 2026).
+> Software engineer on the edge of biology and technology. He builds software and AI for scientists, from single cells to salmon. He works at Spheros Environmental and has an MS in computational biology from Carnegie Mellon (December 2026).
 
 Home: https://rohan-adla.vercel.app/
 
