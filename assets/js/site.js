@@ -1,5 +1,5 @@
 'use strict';
-// Two things happen here: projects open in place, and two bands drift (cells above the work, fish above the river projects).
+// Two things happen here: projects open in place, and two bands drift (fish above the production work, cells above the models).
 
 // ---- Projects
 function setOpen(button, open) {

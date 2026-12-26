@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rohan Adla | Software Engineer, AI and Computational Biology</title>
-<meta name="description" content="Rohan Adla is a software engineer with an MS in computational biology from Carnegie Mellon. He builds AI agents and trains models on biological and medical data.">
+<title>Rohan Adla | Software Engineer, Computational Biology and AI</title>
+<meta name="description" content="Rohan Adla is a software engineer with an MS in computational biology from Carnegie Mellon. He builds software and AI for scientists, from salmon to single cells.">
 <meta name="author" content="Rohan Adla">
 <meta name="google-site-verification" content="zY6gEP9IO_KLc0vJVPcPvOm26f3X5SbSB2ukmiYqoM4">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://rohan-adla.vercel.app/">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Rohan Adla">
-<meta property="og:title" content="Rohan Adla | Software Engineer, AI and Computational Biology">
-<meta property="og:description" content="Software engineer at Spheros Environmental, with an MS in computational biology from Carnegie Mellon.">
+<meta property="og:title" content="Rohan Adla | Software Engineer, Computational Biology and AI">
+<meta property="og:description" content="Software engineer on the edge of biology and technology. I build software and AI for scientists, from salmon to single cells.">
 <meta property="og:url" content="https://rohan-adla.vercel.app/">
 <meta property="og:image" content="https://rohan-adla.vercel.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,8 @@
 <meta property="profile:first_name" content="Rohan">
 <meta property="profile:last_name" content="Adla">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rohan Adla | Software Engineer, AI and Computational Biology">
-<meta name="twitter:description" content="Software engineer at Spheros Environmental, with an MS in computational biology from Carnegie Mellon.">
+<meta name="twitter:title" content="Rohan Adla | Software Engineer, Computational Biology and AI">
+<meta name="twitter:description" content="Software engineer on the edge of biology and technology. I build software and AI for scientists, from salmon to single cells.">
 <meta name="twitter:image" content="https://rohan-adla.vercel.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Rohan Adla's name beside his photo, above a row of cells that turn into squares">
 <script>document.documentElement.classList.add('js')</script>
@@ -54,7 +54,7 @@
       "@type": "ProfilePage",
       "@id": "https://rohan-adla.vercel.app/#page",
       "url": "https://rohan-adla.vercel.app/",
-      "name": "Rohan Adla | Software Engineer, AI and Computational Biology",
+      "name": "Rohan Adla | Software Engineer, Computational Biology and AI",
       "isPartOf": {
         "@id": "https://rohan-adla.vercel.app/#website"
       },
@@ -73,7 +73,7 @@
       "url": "https://rohan-adla.vercel.app/",
       "image": "https://rohan-adla.vercel.app/assets/img/rohan-adla-880.jpg",
       "jobTitle": "Software Engineer",
-      "description": "Rohan Adla is a software engineer with an MS in computational biology from Carnegie Mellon. He builds AI agents and trains models on biological and medical data.",
+      "description": "Rohan Adla is a software engineer with an MS in computational biology from Carnegie Mellon. He builds software and AI for scientists, from salmon to single cells.",
       "worksFor": {
         "@type": "Organization",
         "name": "Spheros Environmental"
@@ -92,9 +92,9 @@
       ],
       "knowsAbout": [
         "Software engineering",
+        "Computational biology",
         "Machine learning",
         "AI agents",
-        "Computational biology",
         "Single-cell genomics",
         "Medical image segmentation",
         "PyTorch",
@@ -132,15 +132,73 @@
       </svg>
     </div>
     <div class="intro">
-      <p class="lede">I’m a software engineer with a biology background. I build AI agents and production software, and I train models on biological and medical data.</p>
+      <p class="lede">Software engineer on the edge of biology and technology. I build software and AI for scientists, from salmon to single cells.</p>
       <p class="now">Software Engineer IV at Spheros Environmental. MS in computational biology from Carnegie Mellon, after a BS in Biology and a BA in Computer Science at UMass Amherst.</p>
       <p class="links"><a class="button" href="mailto:rohanadla8@gmail.com">Email me</a><a class="button button--line" data-config="calendly" href="https://calendly.com/rohanadla8/30min" rel="noreferrer noopener">Book a time</a><a href="https://www.linkedin.com/in/rohan-adla" rel="noreferrer noopener">LinkedIn</a><a href="https://github.com/rohan-ynwa" rel="noreferrer noopener">GitHub</a></p>
     </div>
   </div>
 
-  <div class="band" data-band="cells" role="img" aria-label="Drawing of cells drifting past and turning into squares"></div>
+  <div class="band" data-band="fish" role="img" aria-label="Drawing of fish swimming past and turning into squares"></div>
 
   <div id="work">
+    <section class="group" aria-labelledby="production">
+      <div>
+        <h2 id="production">Production software</h2>
+        <p class="when">Spheros Environmental, 2022 to present</p>
+        <div class="role">
+          <p>I’ve gone from Software Engineer I to IV in four years, and I’m now the technical lead and AWS architect for our fisheries and environmental data systems. Our clients include federal agencies and utilities. I trained our newer engineers and led the software work for the company’s SOC 2 compliance.</p>
+        </div>
+      </div>
+      <ul class="projects">
+        <li id="bluefish">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="bluefish-detail">
+              <span class="toggle__text"><span class="toggle__name">BlueFish</span> Computer vision platform for counting fish</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="bluefish-detail"><div>
+            <div class="detail">
+              <p>BlueFish counts fish on the Columbia and Snake rivers, and it’s deployed at federal and regional hydroelectric projects across the Pacific Northwest. A computer vision model identifies the fish and people review what it found.</p>
+              <p>It was there before I joined, but I’ve remade a lot of it since then and I run it now. I redesigned the UI and UX and moved the front end to React. Behind that I re-architected the core of the back end and the cloud setup on AWS, and optimized both along the way.</p>
+              <p>I built the review workflow, along with the QC tools and the analyses that measure how well the model is doing, and we use those to decide when a site can count without a person checking it. A reviewer covers 16 hours of fish passage in about 20 minutes a day.</p>
+              <p class="tools">Python, React, Django, MySQL, AWS</p>
+            </div>
+          </div></div>
+        </li>
+        <li id="water-transactions">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="water-transactions-detail">
+              <span class="toggle__text"><span class="toggle__name">CBWTP water transactions platform</span> For the National Fish and Wildlife Foundation’s Columbia Basin Water Transactions Program</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="water-transactions-detail"><div>
+            <div class="detail">
+              <p>The foundation describes the program as the largest voluntary instream flow restoration program in the country. State, local and tribal agencies and nonprofits across the Columbia Basin use the platform to keep track of their water transactions, along with habitat and water-quality data. As lead developer I have two engineers working with me, and I’ve been on it since the first client testing, before it launched in 2022.</p>
+              <p>I owned the UI and UX from start to finish and set the design standards it still uses. I modeled the stream networks and watershed data so they sit in the same database as decades of transaction records.</p>
+              <p class="tools">React, Django, Leaflet, AWS<a href="https://www.nfwf.org/programs/columbia-basin-water-transactions-program/columbia-basin-water-transactions-program-2025" rel="noreferrer noopener">About the program</a></p>
+            </div>
+          </div></div>
+        </li>
+        <li id="river-data">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="river-data-detail">
+              <span class="toggle__text"><span class="toggle__name">Clackamas River Data System (CLADS)</span> Fisheries and environmental records</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="river-data-detail"><div>
+            <div class="detail">
+              <p>CLADS has been running since 2018 and holds more than 70 years of fisheries data. I’ve redesigned parts of it since I joined, and I did a lot of the work of moving its database from SQL Server to MySQL.</p>
+              <p>I rebuilt the way new data comes in, and it runs on serverless AWS now.</p>
+              <p class="tools">MySQL, AWS Lambda, Amazon S3</p>
+            </div>
+          </div></div>
+        </li>
+      </ul>
+    </section>
+
     <section class="group" aria-labelledby="agents">
       <div>
         <h2 id="agents">Agentic AI</h2>
@@ -195,6 +253,8 @@
         </li>
       </ul>
     </section>
+
+    <div class="band" data-band="cells" role="img" aria-label="Drawing of cells drifting past and turning into squares"></div>
 
     <section class="group" aria-labelledby="models">
       <div>
@@ -254,66 +314,6 @@
           <div class="panel" id="mri-detail"><div>
             <div class="detail">
               <p>At the lab I’m building the pipeline that segments the MRI scans for one project. On another one I own the uncertainty estimation, so you can see how sure the model is about an answer. The rest of the lab and I are writing that manuscript together.</p>
-            </div>
-          </div></div>
-        </li>
-      </ul>
-    </section>
-
-    <div class="band" data-band="fish" role="img" aria-label="Drawing of fish swimming past and turning into squares"></div>
-
-    <section class="group" aria-labelledby="production">
-      <div>
-        <h2 id="production">Production software</h2>
-        <p class="when">Spheros Environmental, 2022 to present</p>
-        <div class="role">
-          <p>I’ve gone from Software Engineer I to IV in four years, and I’m now the technical lead and AWS architect for our fisheries and environmental data systems. Our clients include federal agencies and utilities. I trained our newer engineers and led the software work for the company’s SOC 2 compliance.</p>
-        </div>
-      </div>
-      <ul class="projects">
-        <li id="bluefish">
-          <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="bluefish-detail">
-              <span class="toggle__text"><span class="toggle__name">BlueFish</span> Computer vision platform for counting fish</span>
-              <span class="toggle__sign" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="panel" id="bluefish-detail"><div>
-            <div class="detail">
-              <p>BlueFish counts fish on the Columbia and Snake rivers, and it’s deployed at federal and regional hydroelectric projects across the Pacific Northwest. A computer vision model identifies the fish and people review what it found.</p>
-              <p>It was there before I joined, but I’ve remade a lot of it since then and I run it now. I redesigned the UI and UX and moved the front end to React. Behind that I re-architected the core of the back end and the cloud setup on AWS, and optimized both along the way.</p>
-              <p>I built the review workflow, along with the QC tools and the analyses that measure how well the model is doing, and we use those to decide when a site can count without a person checking it. A reviewer covers 16 hours of fish passage in about 20 minutes a day.</p>
-              <p class="tools">Python, React, Django, MySQL, AWS</p>
-            </div>
-          </div></div>
-        </li>
-        <li id="water-transactions">
-          <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="water-transactions-detail">
-              <span class="toggle__text"><span class="toggle__name">CBWTP water transactions platform</span> For the National Fish and Wildlife Foundation’s Columbia Basin Water Transactions Program</span>
-              <span class="toggle__sign" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="panel" id="water-transactions-detail"><div>
-            <div class="detail">
-              <p>The foundation describes the program as the largest voluntary instream flow restoration program in the country. State, local and tribal agencies and nonprofits across the Columbia Basin use the platform to keep track of their water transactions, along with habitat and water-quality data. As lead developer I have two engineers working with me, and I’ve been on it since the first client testing, before it launched in 2022.</p>
-              <p>I owned the UI and UX from start to finish and set the design standards it still uses. I modeled the stream networks and watershed data so they sit in the same database as decades of transaction records.</p>
-              <p class="tools">React, Django, Leaflet, AWS<a href="https://www.nfwf.org/programs/columbia-basin-water-transactions-program/columbia-basin-water-transactions-program-2025" rel="noreferrer noopener">About the program</a></p>
-            </div>
-          </div></div>
-        </li>
-        <li id="river-data">
-          <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="river-data-detail">
-              <span class="toggle__text"><span class="toggle__name">Clackamas River Data System (CLADS)</span> Fisheries and environmental records</span>
-              <span class="toggle__sign" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="panel" id="river-data-detail"><div>
-            <div class="detail">
-              <p>CLADS has been running since 2018 and holds more than 70 years of fisheries data. I’ve redesigned parts of it since I joined, and I did a lot of the work of moving its database from SQL Server to MySQL.</p>
-              <p>I rebuilt the way new data comes in, and it runs on serverless AWS now.</p>
-              <p class="tools">MySQL, AWS Lambda, Amazon S3</p>
             </div>
           </div></div>
         </li>

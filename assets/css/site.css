@@ -53,7 +53,7 @@ h1 { font: 500 min(12.7vw, 26.4svh, 190px)/.95 var(--display); letter-spacing: -
 .button--line { background: none; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
 .button:active { transform: translateY(1px); }
 
-/* The two moving bands: cells above the work, fish above the river projects */
+/* The two moving bands: fish above the production work, cells above the models */
 .band { position: relative; height: min(25svh, 230px); margin-top: 5svh; }
 #work .band { margin-top: clamp(80px, 14svh, 140px); }
 #work .band + .group { margin-top: 24px; }
@@ -110,14 +110,22 @@ html:not(.js) :is(.toggle__sign, .band) { display: none; }
   .menu { height: 52px; justify-content: space-between; }
   .menu a:last-child { margin: 0; }
   h1 { font-size: 17.2vw; grid-column: 1 / 3; }
-  .portrait { grid-column: 1; grid-row: 2; width: 44vw; margin-top: 16px; }
-  .intro { grid-column: 1 / 3; grid-row: 3; }
+  /* The photo and the byline share a row, and the rest of the intro runs full width below them */
+  .hero { grid-template: auto auto auto auto / 40vw minmax(0, 1fr); column-gap: 18px; }
+  .portrait { grid-column: 1; grid-row: 2; width: 100%; margin-top: 20px; }
+  .intro { display: contents; }
+  .lede { grid-column: 2; grid-row: 2; align-self: center; margin-top: 20px; font-size: clamp(1.08rem, 4.75vw, 1.4rem); line-height: 1.28; }
+  .now { grid-column: 1 / 3; margin-top: 20px; }
+  .intro .links { grid-column: 1 / 3; }
   /* Buttons on one line, LinkedIn and GitHub on the next */
   .intro .links::before { content: ""; order: 1; flex-basis: 100%; }
   .intro .links a:not(.button) { order: 2; }
-  .band { height: 150px; }
-  .group { grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .toggle__icon { width: 68px; }
+  /* Each drawing sits closer to the section it introduces than to the one above */
+  .band, #work .band { height: 150px; margin-top: 36px; }
+  .group { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 64px; }
+  .band + #work > .group:first-child, #work .band + .group { margin-top: 28px; }
+  .toggle__icon { display: none; } /* keeps every project title on one left edge */
+  .about { padding-bottom: calc(48px + env(safe-area-inset-bottom)); }
   .detail { padding-right: .3rem; }
 }
 @media (prefers-reduced-motion: reduce) {
