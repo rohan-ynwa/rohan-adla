@@ -141,6 +141,59 @@
   <div class="band" data-band="cells" data-label="Drawing of cells drifting past and turning into squares"></div>
 
   <div id="work">
+    <section class="group" aria-labelledby="agents">
+      <div>
+        <h2 id="agents">Agentic AI</h2>
+      </div>
+      <ul class="projects">
+        <li id="medical-agent">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="medical-agent-detail">
+              <span class="toggle__text"><span class="toggle__name">Medical AI agent</span> HexAI Lab, University of Pittsburgh</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="medical-agent-detail"><div>
+            <div class="detail">
+              <p>I work on the evidence retrieval and the safety side of an agent the lab is building. I test it, and I’ve designed and built fixes for what I found. The first paper is in preparation, and I’m a co‑author on it.</p>
+            </div>
+          </div></div>
+        </li>
+        <li id="pwr-up">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="pwr-up-detail">
+              <svg class="toggle__icon" viewBox="0 0 80 40" aria-hidden="true"><rect width="80" height="40" rx="8" fill="#D4B8CC"/><g transform="translate(8 6) scale(.8)"><path d="M3 15Q40 23 77 15" fill="none" stroke="#1A1418" stroke-width="3.5" stroke-linecap="round"/><g fill="#1A1418"><rect x="13" y="4" width="8.5" height="27" rx="2.5" transform="rotate(9 17.2 17.5)"/><rect x="23" y="9.5" width="5" height="17" rx="2" transform="rotate(8 25.5 18)"/><rect x="58.5" y="4" width="8.5" height="27" rx="2.5" transform="rotate(-9 62.8 17.5)"/><rect x="52" y="9.5" width="5" height="17" rx="2" transform="rotate(-8 54.5 18)"/></g></g></svg>
+              <span class="toggle__text"><span class="toggle__name">pwr-up</span> Training app with an AI agent, used every day</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="pwr-up-detail"><div>
+            <div class="detail">
+              <p>pwr-up is a training log for powerlifters that I built from scratch, and about five people use it every day. You log your sets on your phone, even if the gym has no signal, and it all goes into a Google spreadsheet your coach can edit.</p>
+              <p>Every week a Claude agent reads your training and suggests changes, and you decide which ones to keep. It can’t edit your plan, and if it can’t point to a number in your log the suggestion gets dropped. You can also ask it training questions and it answers from published papers, with the quote it used. I run it against 60 test weeks before any change goes out.</p>
+              <p class="tools">React, Node.js, Claude</p>
+              <a class="button" href="https://pwr-up.vercel.app" rel="noreferrer noopener">Open pwr-up</a>
+            </div>
+          </div></div>
+        </li>
+        <li id="agent-audit">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="agent-audit-detail">
+              <span class="toggle__text"><span class="toggle__name">Auditing an AI science agent</span> Checking an AI agent’s biology work</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="agent-audit-detail"><div>
+            <div class="detail">
+              <p class="credit">Class project at Carnegie Mellon</p>
+              <p>For a class at Carnegie Mellon I gave an AI agent some protein and single-cell analyses to do, then redid them myself to see if it got them right. It got 8 of the 9 cell types wrong. It also had the protein numbered wrong, which would have thrown off every structural measurement after that.</p>
+              <p class="tools">Claude, OpenScience</p>
+            </div>
+          </div></div>
+        </li>
+      </ul>
+    </section>
+
     <section class="group" aria-labelledby="production">
       <div>
         <h2 id="production">Production software</h2>
@@ -199,59 +252,6 @@
     </section>
 
     <div class="band" data-band="fish" data-label="Drawing of fish swimming past and turning into squares"></div>
-
-    <section class="group" aria-labelledby="agents">
-      <div>
-        <h2 id="agents">Agentic AI</h2>
-      </div>
-      <ul class="projects">
-        <li id="medical-agent">
-          <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="medical-agent-detail">
-              <span class="toggle__text"><span class="toggle__name">Medical AI agent</span> HexAI Lab, University of Pittsburgh</span>
-              <span class="toggle__sign" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="panel" id="medical-agent-detail"><div>
-            <div class="detail">
-              <p>I test the safety rules and the prompt-injection defenses on an agent the lab is building. I check what it says against the papers it cites to see if they back it up, and I’m helping design the fixes. There’s a manuscript in preparation that I’m a co‑author on.</p>
-            </div>
-          </div></div>
-        </li>
-        <li id="pwr-up">
-          <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="pwr-up-detail">
-              <svg class="toggle__icon" viewBox="0 0 80 40" aria-hidden="true"><rect width="80" height="40" rx="8" fill="#D4B8CC"/><g transform="translate(8 6) scale(.8)"><path d="M3 15Q40 23 77 15" fill="none" stroke="#1A1418" stroke-width="3.5" stroke-linecap="round"/><g fill="#1A1418"><rect x="13" y="4" width="8.5" height="27" rx="2.5" transform="rotate(9 17.2 17.5)"/><rect x="23" y="9.5" width="5" height="17" rx="2" transform="rotate(8 25.5 18)"/><rect x="58.5" y="4" width="8.5" height="27" rx="2.5" transform="rotate(-9 62.8 17.5)"/><rect x="52" y="9.5" width="5" height="17" rx="2" transform="rotate(-8 54.5 18)"/></g></g></svg>
-              <span class="toggle__text"><span class="toggle__name">pwr-up</span> Training app with an AI agent, used every day</span>
-              <span class="toggle__sign" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="panel" id="pwr-up-detail"><div>
-            <div class="detail">
-              <p>pwr-up is a training log for powerlifters that I built from scratch, and about five people use it every day. You log your sets on your phone, even if the gym has no signal, and it all goes into a Google spreadsheet your coach can edit.</p>
-              <p>Every week a Claude agent reads your training and suggests changes, and you decide which ones to keep. It can’t edit your plan, and if it can’t point to a number in your log the suggestion gets dropped. You can also ask it training questions and it answers from published papers, with the quote it used. I run it against 60 test weeks before any change goes out.</p>
-              <p class="tools">React, Node.js, Claude</p>
-              <a class="button" href="https://pwr-up.vercel.app" rel="noreferrer noopener">Open pwr-up</a>
-            </div>
-          </div></div>
-        </li>
-        <li id="agent-audit">
-          <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="agent-audit-detail">
-              <span class="toggle__text"><span class="toggle__name">Auditing an AI science agent</span> Checking an AI agent’s biology work</span>
-              <span class="toggle__sign" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="panel" id="agent-audit-detail"><div>
-            <div class="detail">
-              <p class="credit">Class project at Carnegie Mellon</p>
-              <p>For a class at Carnegie Mellon I gave an AI agent some protein and single-cell analyses to do, then redid them myself to see if it got them right. It got 8 of the 9 cell types wrong. It also had the protein numbered wrong, which would have thrown off every structural measurement after that.</p>
-              <p class="tools">Claude, OpenScience</p>
-            </div>
-          </div></div>
-        </li>
-      </ul>
-    </section>
 
     <section class="group" aria-labelledby="models">
       <div>
