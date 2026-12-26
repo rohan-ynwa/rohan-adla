@@ -14,6 +14,7 @@ const edits = {
   // Every absolute link to this site shares the canonical's origin, structured data included
   'index.html': (s) => s
     .replaceAll(new URL(s.match(/<link rel="canonical" href="([^"]+)"/)[1]).origin, origin)
+    .replace(/("alternateName": ")[^"]*(")/, (_, a, b) => a + new URL(origin).host + b)
     .replace(/(<a data-config="calendly" href=")[^"]*(")/g, (_, a, b) => a + cfg.calendlyUrl + b),
   'sitemap.xml': (s) => s.replace(/(<(?:image:)?loc>)([^<]+)(<\/(?:image:)?loc>)/g, (_, a, u, b) => a + reorigin(u) + b),
   'robots.txt': (s) => s.replace(/(Sitemap: )(\S+)/, (_, a, u) => a + reorigin(u)),
