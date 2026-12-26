@@ -53,11 +53,16 @@ h1 { font: 500 min(12.7vw, 26.4svh, 190px)/.95 var(--display); letter-spacing: -
 .button--line { background: none; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
 .button:active { transform: translateY(1px); }
 
-/* The two moving bands: fish above the production work, cells above the models */
+/* The moving bands: cells under the opening, fish below the production work */
 .band { position: relative; height: min(25svh, 230px); margin-top: 5svh; }
-#work .band { margin-top: clamp(80px, 14svh, 140px); }
-#work .band + .group { margin-top: 24px; }
+#work .band { margin-top: 24px; } /* close to the section it ends */
 .band canvas { position: absolute; left: 0; top: 0; pointer-events: none; }
+/* Sits under the plus signs and matches them. The paper ring keeps passing drawings off its edge */
+.pause { appearance: none; position: absolute; right: var(--edge); bottom: 0; width: 34px; height: 34px; border: 2px solid var(--ink); border-radius: 50%; background: var(--bg); box-shadow: 0 0 0 5px var(--bg); cursor: pointer; transition: background-color .15s; }
+.pause::before { content: ""; position: absolute; inset: -8px; } /* a 46px target for fingers */
+.pause::after { content: ""; position: absolute; left: 10px; top: 9px; width: 10px; height: 12px; background: linear-gradient(90deg, var(--ink) 3px, transparent 3px 7px, var(--ink) 7px); }
+.pause.is-paused::after { left: 11px; background: var(--ink); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+@media (hover: hover) { .pause:hover { background: var(--accent); } }
 
 /* Work, grouped by skill */
 #work, #about { scroll-margin-top: 40px; } /* leaves some air above the heading */
@@ -83,6 +88,7 @@ h2 { font: 520 clamp(2.1rem, 3.5vw, 3.25rem)/1.05 var(--display); letter-spacing
 
 .detail { padding: .1rem 3rem 1.8rem 0; max-width: 41rem; }
 .detail .button { margin-top: 1.1em; }
+.credit { font-size: .95rem; font-weight: 600; }
 .tools { font-size: .95rem; margin-top: .8em; }
 .tools a { margin-left: .9em; }
 
@@ -120,17 +126,18 @@ html:not(.js) :is(.toggle__sign, .band) { display: none; }
   /* Buttons on one line, LinkedIn and GitHub on the next */
   .intro .links::before { content: ""; order: 1; flex-basis: 100%; }
   .intro .links a:not(.button) { order: 2; }
-  /* Each drawing sits closer to the section it introduces than to the one above */
-  .band, #work .band { height: 150px; margin-top: 36px; }
+  .band { height: 150px; margin-top: 36px; }
+  #work .band { margin-top: 20px; }
   .group { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 64px; }
-  .band + #work > .group:first-child, #work .band + .group { margin-top: 28px; }
+  .band + #work > .group:first-child { margin-top: 28px; }
+  #work .band + .group { margin-top: 48px; }
   .toggle__icon { display: none; } /* keeps every project title on one left edge */
   .about { padding-bottom: calc(48px + env(safe-area-inset-bottom)); }
   .detail { padding-right: .3rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .js .panel, .js .panel > div, .js .panel.is-open > div, .js .panel.is-open, .toggle__sign, .toggle__sign::before, .toggle__sign::after, .button { transition: none; }
+  .js .panel, .js .panel > div, .js .panel.is-open > div, .js .panel.is-open, .toggle__sign, .toggle__sign::before, .toggle__sign::after, .button, .pause { transition: none; }
 }
 @media print {
   .band, .menu, .toggle__sign { display: none; }

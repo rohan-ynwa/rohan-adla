@@ -1,5 +1,5 @@
 'use strict';
-// Two things happen here: projects open in place, and two bands drift (fish above the production work, cells above the models).
+// Two things happen here: projects open in place, and two bands drift (cells under the opening, fish below the production work).
 
 // ---- Projects
 function setOpen(button, open) {
@@ -89,8 +89,8 @@ function makeFlock(isFish) {
   let items = [], made = 0, wait = 0, width = 0;
   function add(w, h, at) {
     const phone = innerWidth < PHONE;
-    const size = isFish ? (phone ? .44 : .8) * (150 + rand() * 190) : (phone ? .74 : 1) * (56 + rand() * 46);
-    const pad = size * (isFish ? .16 : .56);
+    const size = isFish ? (phone ? 112 + rand() * 40 : .8 * (150 + rand() * 190)) : (phone ? .74 : 1) * (56 + rand() * 46);
+    const pad = size * (isFish ? .23 : .63) + 6; // room for the tail, the wobble and the bobbing
     made++;
     items.push({
       x: at ?? -size, y: h > pad * 2 ? pad + rand() * (h - pad * 2) : h / 2, size,
@@ -116,7 +116,7 @@ function startBand(host) {
   const isFish = host.dataset.band === 'fish', draw = isFish ? drawFish : drawCell, flock = makeFlock(isFish);
   const canvas = document.createElement('canvas'), c = canvas.getContext('2d');
   const small = document.createElement('canvas'), s = small.getContext('2d', { willReadFrequently: true });
-  canvas.setAttribute('aria-hidden', 'true'); host.append(canvas);
+  canvas.setAttribute('role', 'img'); canvas.setAttribute('aria-label', host.dataset.label); host.append(canvas);
   let W = 0, H = 0, t = STILL ? 6 : 0, last = 0, frame = 0;
 
   const drawAll = (ctx, accent, body, mark) => {
@@ -156,10 +156,21 @@ function startBand(host) {
     canvas.width = W * ratio; canvas.height = H * ratio; canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
     c.setTransform(ratio, 0, 0, ratio, 0, 0); flock.step(0, W, H); paint();
   }).observe(host);
-  // Runs only while the band is on screen. Reduced motion keeps the first still
-  if (!STILL) new IntersectionObserver(([entry]) => {
+  if (STILL) return; // reduced motion keeps the first still, so there is nothing to pause
+  // Runs only while the band is on screen and nobody has paused it
+  let onScreen = false;
+  const run = () => {
     cancelAnimationFrame(frame);
-    if (entry.isIntersecting) { last = performance.now(); frame = requestAnimationFrame(tick); }
-  }).observe(host);
+    if (onScreen && !paused) { last = performance.now(); frame = requestAnimationFrame(tick); }
+  };
+  new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; run(); }).observe(host);
+  // Every band has a pause button, and any of them stops them all
+  const button = document.createElement('button');
+  button.type = 'button'; button.className = 'pause'; host.append(button);
+  const label = () => { button.setAttribute('aria-label', paused ? 'Play the moving drawings' : 'Pause the moving drawings'); button.classList.toggle('is-paused', paused); };
+  button.addEventListener('click', () => { paused = !paused; bands.forEach((update) => update()); });
+  bands.push(() => { label(); run(); }); label();
 }
+let paused = false;
+const bands = [];
 document.querySelectorAll('[data-band]').forEach(startBand);

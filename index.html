@@ -133,12 +133,12 @@
     </div>
     <div class="intro">
       <p class="lede">Software engineer on the edge of biology and technology. I build software and AI for scientists, from single cells to salmon.</p>
-      <p class="now">Software Engineer IV at Spheros Environmental. MS in computational biology from Carnegie Mellon, after a BS in Biology and a BA in Computer Science at UMass Amherst.</p>
+      <p class="now">Software Engineer IV and technical lead at Spheros Environmental. MS in computational biology from Carnegie Mellon.</p>
       <p class="links"><a class="button" href="mailto:rohanadla8@gmail.com">Email me</a><a class="button button--line" data-config="calendly" href="https://calendly.com/rohanadla8/30min" rel="noreferrer noopener">Book a time</a><a href="https://www.linkedin.com/in/rohan-adla" rel="noreferrer noopener">LinkedIn</a><a href="https://github.com/rohan-ynwa" rel="noreferrer noopener">GitHub</a></p>
     </div>
   </div>
 
-  <div class="band" data-band="fish" role="img" aria-label="Drawing of fish swimming past and turning into squares"></div>
+  <div class="band" data-band="cells" data-label="Drawing of cells drifting past and turning into squares"></div>
 
   <div id="work">
     <section class="group" aria-labelledby="production">
@@ -146,14 +146,14 @@
         <h2 id="production">Production software</h2>
         <p class="when">Spheros Environmental, 2022 to present</p>
         <div class="role">
-          <p>I’ve gone from Software Engineer I to IV in four years, and I’m now the technical lead and AWS architect for our fisheries and environmental data systems. Our clients include federal agencies and utilities. I trained our newer engineers and led the software work for the company’s SOC 2 compliance.</p>
+          <p>I’ve spent four years building software with scientists at Spheros. I’ve gone from Software Engineer I to IV, and I’m now the technical lead and AWS architect for our fisheries and environmental data systems. Our clients include federal agencies and utilities. I trained our newer engineers and led the software work for the company’s SOC 2 compliance.</p>
         </div>
       </div>
       <ul class="projects">
         <li id="bluefish">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="bluefish-detail">
-              <span class="toggle__text"><span class="toggle__name">BlueFish</span> Computer vision platform for counting fish</span>
+              <span class="toggle__text"><span class="toggle__name">BlueFish</span> AI-assisted fish counting at hydroelectric dams</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
@@ -169,14 +169,14 @@
         <li id="water-transactions">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="water-transactions-detail">
-              <span class="toggle__text"><span class="toggle__name">CBWTP water transactions platform</span> For the National Fish and Wildlife Foundation’s Columbia Basin Water Transactions Program</span>
+              <span class="toggle__text"><span class="toggle__name">CBWTP water transactions platform</span> Lead developer of a water and habitat data platform</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="water-transactions-detail"><div>
             <div class="detail">
-              <p>The foundation describes the program as the largest voluntary instream flow restoration program in the country. State, local and tribal agencies and nonprofits across the Columbia Basin use the platform to keep track of their water transactions, along with habitat and water-quality data. As lead developer I have two engineers working with me, and I’ve been on it since the first client testing, before it launched in 2022.</p>
-              <p>I owned the UI and UX from start to finish and set the design standards it still uses. I modeled the stream networks and watershed data so they sit in the same database as decades of transaction records.</p>
+              <p class="credit">For the National Fish and Wildlife Foundation’s Columbia Basin Water Transactions Program</p>
+              <p>The Columbia Basin Water Transactions Program pays to keep water in rivers for fish, and this is where its partners keep track of all of it. I’m the lead developer with two engineers working with me, and I’ve been on it since before it launched in 2022. I designed the whole UI, and I put the stream and watershed data in the same database as decades of transaction records.</p>
               <p class="tools">React, Django, Leaflet, AWS<a href="https://www.nfwf.org/programs/columbia-basin-water-transactions-program/columbia-basin-water-transactions-program-2025" rel="noreferrer noopener">About the program</a></p>
             </div>
           </div></div>
@@ -184,14 +184,13 @@
         <li id="river-data">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="river-data-detail">
-              <span class="toggle__text"><span class="toggle__name">Clackamas River Data System (CLADS)</span> Fisheries and environmental records</span>
+              <span class="toggle__text"><span class="toggle__name">Clackamas River Data System (CLADS)</span> More than 70 years of fisheries data, running on AWS</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="river-data-detail"><div>
             <div class="detail">
-              <p>CLADS has been running since 2018 and holds more than 70 years of fisheries data. I’ve redesigned parts of it since I joined, and I did a lot of the work of moving its database from SQL Server to MySQL.</p>
-              <p>I rebuilt the way new data comes in, and it runs on serverless AWS now.</p>
+              <p>CLADS holds more than 70 years of fisheries data and has been running since 2018. I did a lot of the move from SQL Server to MySQL, and I rebuilt how new data comes in so it runs on serverless AWS now.</p>
               <p class="tools">MySQL, AWS Lambda, Amazon S3</p>
             </div>
           </div></div>
@@ -199,30 +198,13 @@
       </ul>
     </section>
 
+    <div class="band" data-band="fish" data-label="Drawing of fish swimming past and turning into squares"></div>
+
     <section class="group" aria-labelledby="agents">
       <div>
         <h2 id="agents">Agentic AI</h2>
       </div>
       <ul class="projects">
-        <li id="pwr-up">
-          <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="pwr-up-detail">
-              <svg class="toggle__icon" viewBox="0 0 80 40" aria-hidden="true"><rect width="80" height="40" rx="8" fill="#D4B8CC"/><g transform="translate(8 6) scale(.8)"><path d="M3 15Q40 23 77 15" fill="none" stroke="#1A1418" stroke-width="3.5" stroke-linecap="round"/><g fill="#1A1418"><rect x="13" y="4" width="8.5" height="27" rx="2.5" transform="rotate(9 17.2 17.5)"/><rect x="23" y="9.5" width="5" height="17" rx="2" transform="rotate(8 25.5 18)"/><rect x="58.5" y="4" width="8.5" height="27" rx="2.5" transform="rotate(-9 62.8 17.5)"/><rect x="52" y="9.5" width="5" height="17" rx="2" transform="rotate(-8 54.5 18)"/></g></g></svg>
-              <span class="toggle__text"><span class="toggle__name">pwr-up</span> Powerlifting app with a weekly AI review</span>
-              <span class="toggle__sign" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="panel" id="pwr-up-detail"><div>
-            <div class="detail">
-              <p>pwr-up is a training log for powerlifting that I built end to end, and about five people use it every day. You log your sets at the gym, with or without signal, and they sync to a Google spreadsheet your coach can edit. There are 112 unit tests that run in CI on every pull request.</p>
-              <p>Once a week a Claude agent goes through your training and suggests changes, which you can approve or reject. It only has read-only tools, so it can’t touch the plan itself. If a suggestion doesn’t quote a number from your log, the code throws it out.</p>
-              <p>When I change the agent I run it against 60 test weeks before it goes out. I made a trace viewer for it too, so I can read a review back as a transcript and see each tool call and what got thrown out. Prompt caching cut the cost of a review in half.</p>
-              <p>You can ask it training questions too. It answers from open‑access papers and has to quote the passage word for word, otherwise the answer is held back, and if the papers don’t cover something it won’t answer.</p>
-              <p class="tools">React, Node.js, Claude</p>
-              <a class="button" href="https://pwr-up.vercel.app" rel="noreferrer noopener">Open pwr-up</a>
-            </div>
-          </div></div>
-        </li>
         <li id="medical-agent">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="medical-agent-detail">
@@ -236,25 +218,40 @@
             </div>
           </div></div>
         </li>
+        <li id="pwr-up">
+          <h3>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="pwr-up-detail">
+              <svg class="toggle__icon" viewBox="0 0 80 40" aria-hidden="true"><rect width="80" height="40" rx="8" fill="#D4B8CC"/><g transform="translate(8 6) scale(.8)"><path d="M3 15Q40 23 77 15" fill="none" stroke="#1A1418" stroke-width="3.5" stroke-linecap="round"/><g fill="#1A1418"><rect x="13" y="4" width="8.5" height="27" rx="2.5" transform="rotate(9 17.2 17.5)"/><rect x="23" y="9.5" width="5" height="17" rx="2" transform="rotate(8 25.5 18)"/><rect x="58.5" y="4" width="8.5" height="27" rx="2.5" transform="rotate(-9 62.8 17.5)"/><rect x="52" y="9.5" width="5" height="17" rx="2" transform="rotate(-8 54.5 18)"/></g></g></svg>
+              <span class="toggle__text"><span class="toggle__name">pwr-up</span> Training app with an AI agent, used every day</span>
+              <span class="toggle__sign" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="panel" id="pwr-up-detail"><div>
+            <div class="detail">
+              <p>pwr-up is a training log for powerlifters that I built from scratch, and about five people use it every day. You log your sets on your phone, even if the gym has no signal, and it all goes into a Google spreadsheet your coach can edit.</p>
+              <p>Every week a Claude agent reads your training and suggests changes, and you decide which ones to keep. It can’t edit your plan, and if it can’t point to a number in your log the suggestion gets dropped. You can also ask it training questions and it answers from published papers, with the quote it used. I run it against 60 test weeks before any change goes out.</p>
+              <p class="tools">React, Node.js, Claude</p>
+              <a class="button" href="https://pwr-up.vercel.app" rel="noreferrer noopener">Open pwr-up</a>
+            </div>
+          </div></div>
+        </li>
         <li id="agent-audit">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="agent-audit-detail">
-              <span class="toggle__text"><span class="toggle__name">Auditing an AI science agent</span> Class project at Carnegie Mellon</span>
+              <span class="toggle__text"><span class="toggle__name">Auditing an AI science agent</span> Checking an AI agent’s biology work</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="agent-audit-detail"><div>
             <div class="detail">
-              <p>For a generative AI class I ran protein-structure and gene expression analyses through an AI agent, and then redid them myself to check its work. It had 8 of the 9 cell types labeled wrong because it only looked for markers in the most variable genes.</p>
-              <p>The residues were numbered wrong too, and if I hadn’t caught that, every structural measurement would have been in the wrong place.</p>
+              <p class="credit">Class project at Carnegie Mellon</p>
+              <p>For a class at Carnegie Mellon I gave an AI agent some protein and single-cell analyses to do, then redid them myself to see if it got them right. It got 8 of the 9 cell types wrong. It also had the protein numbered wrong, which would have thrown off every structural measurement after that.</p>
               <p class="tools">Claude, OpenScience</p>
             </div>
           </div></div>
         </li>
       </ul>
     </section>
-
-    <div class="band" data-band="cells" role="img" aria-label="Drawing of cells drifting past and turning into squares"></div>
 
     <section class="group" aria-labelledby="models">
       <div>
@@ -264,14 +261,14 @@
         <li id="scgpt">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="scgpt-detail">
-              <span class="toggle__text"><span class="toggle__name">Fine-tuning scGPT</span> Team project on gene expression in lung tissue</span>
+              <span class="toggle__text"><span class="toggle__name">Fine-tuning scGPT</span> Predicting gene expression in lung cells</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="scgpt-detail"><div>
             <div class="detail">
-              <p>I did this with Vania Halim and Dylan Setiawan at Carnegie Mellon. The model predicts gene expression in a lung cell from the cells around it, and my part was the fine‑tuning study.</p>
-              <p>I fine‑tuned scGPT’s receiver encoder with rank-8 LoRA and it beat the frozen version in every seed I ran. To see if the extra capacity explained it, I ran two controls of the same size, and neither of them beat the frozen version.</p>
+              <p class="credit">Team project at Carnegie Mellon</p>
+              <p>This was a class project with Vania Halim and Dylan Setiawan. We wanted to predict which genes a lung cell turns on by looking at the cells around it, and I did the fine‑tuning. I used LoRA on part of scGPT and it beat the frozen model every time I ran it. I also ran two controls of the same size to check it wasn’t just from adding more parameters, and neither of those beat it.</p>
               <p class="tools">Python, PyTorch, LoRA, Terraform, Nextflow</p>
             </div>
           </div></div>
@@ -279,13 +276,14 @@
         <li id="gene-regulation">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="gene-regulation-detail">
-              <span class="toggle__text"><span class="toggle__name">Gene regulation</span> Team project with single-cell data</span>
+              <span class="toggle__text"><span class="toggle__name">Gene regulation</span> Linking open DNA to the genes it controls</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="gene-regulation-detail"><div>
             <div class="detail">
-              <p>Our team at Carnegie Mellon used paired scATAC-seq and scRNA-seq data to look for the stretches of open DNA that control each gene. I wrote the step that cuts the candidates from about 178 regions per gene to about 22, and then I checked the ones that were left against known enhancers.</p>
+              <p class="credit">Team project at Carnegie Mellon</p>
+              <p>Our team wanted to know which stretches of open DNA control which genes, using single-cell data. There are about 178 candidates per gene, and I wrote the step that gets that down to about 22. Then I checked those against enhancers that are already known.</p>
               <p class="tools">Python, Scanpy, elastic net</p>
             </div>
           </div></div>
@@ -293,13 +291,13 @@
         <li id="ecg">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="ecg-detail">
-              <span class="toggle__text"><span class="toggle__name">ECG classifier</span> 20 heart conditions from a 12-lead ECG</span>
+              <span class="toggle__text"><span class="toggle__name">ECG classifier</span> Detecting 20 heart conditions with deep learning</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="ecg-detail"><div>
             <div class="detail">
-              <p>I turned 12,334 recordings into wavelet spectrograms so I could use a pretrained ResNet-18 on them, and I changed the network to take all 12 leads. I split the data by patient so the same person can’t end up in both training and testing.</p>
+              <p>This one reads a 12-lead ECG and labels 20 heart conditions. I turned 12,334 recordings into images so I could use a ResNet-18 that was already trained on pictures, and I changed it to take all 12 leads. Each patient is only in training or testing, so the model never gets tested on someone it has already seen.</p>
               <p class="tools">Python, PyTorch, ResNet-18<a href="https://github.com/rohan-ynwa/al-ecg-spectrogram-net" rel="noreferrer noopener">Read the code</a></p>
             </div>
           </div></div>
