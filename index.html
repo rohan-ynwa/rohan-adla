@@ -150,7 +150,7 @@
         <li id="medical-agent">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="medical-agent-detail">
-              <span class="toggle__text"><span class="toggle__name">Medical AI agent</span> HexAI Lab, University of Pittsburgh</span>
+              <span class="toggle__text"><span class="toggle__name">Medical AI agent</span> Evidence retrieval and safety, HexAI Lab at Pittsburgh</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
@@ -160,17 +160,20 @@
             </div>
           </div></div>
         </li>
-        <li id="agent-audit">
+        <li id="clawbio">
           <h3>
-            <button class="toggle" type="button" aria-expanded="false" aria-controls="agent-audit-detail">
-              <span class="toggle__text"><span class="toggle__name">AI agents for single-cell analysis</span> Generative AI for Biomedicine, Carnegie Mellon</span>
+            <button class="toggle" type="button" aria-expanded="false" aria-controls="clawbio-detail">
+              <span class="toggle__text"><span class="toggle__name">ClawBio</span> Contributor to an open-source bioinformatics toolkit for AI agents</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
-          <div class="panel" id="agent-audit-detail"><div>
+          <div class="panel" id="clawbio-detail"><div>
             <div class="detail">
-              <p>For my Generative AI for Biomedicine class at Carnegie Mellon I had an AI agent analyze single-cell and spatial gene expression data, and then I redid the analysis myself to check its work. It found the right marker genes but still labeled most of the immune cell types wrong, and it kept going even after noting that they didn’t match.</p>
-              <p class="tools">Claude, OpenScience</p>
+              <p class="credit">Open source</p>
+              <p>ClawBio is an open-source toolkit that lets AI agents run bioinformatics analyses, and I built the cell type audit for it. An agent I ran on single-cell data at Carnegie Mellon found the right marker genes and then put most of the labels on the wrong cells. The audit catches that.</p>
+              <p>It checks a dataset's labels against Human Protein Atlas markers for 44 human cell types and says unsure when the markers do not settle it. I would rather it abstain than guess. On development data it supported none of 16 known-wrong labels and 95 of 104 correct ones.</p>
+              <p class="tools">Python, AnnData, SciPy</p>
+              <a class="button" href="https://github.com/ClawBio/ClawBio" rel="noreferrer noopener">Read the code</a>
             </div>
           </div></div>
         </li>
@@ -178,7 +181,7 @@
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="pwr-up-detail">
               <svg class="toggle__icon" viewBox="0 0 80 40" aria-hidden="true"><rect width="80" height="40" rx="8" fill="#D4B8CC"/><g transform="translate(8 6) scale(.8)"><path d="M3 15Q40 23 77 15" fill="none" stroke="#1A1418" stroke-width="3.5" stroke-linecap="round"/><g fill="#1A1418"><rect x="13" y="4" width="8.5" height="27" rx="2.5" transform="rotate(9 17.2 17.5)"/><rect x="23" y="9.5" width="5" height="17" rx="2" transform="rotate(8 25.5 18)"/><rect x="58.5" y="4" width="8.5" height="27" rx="2.5" transform="rotate(-9 62.8 17.5)"/><rect x="52" y="9.5" width="5" height="17" rx="2" transform="rotate(-8 54.5 18)"/></g></g></svg>
-              <span class="toggle__text"><span class="toggle__name">pwr-up</span> Training app with an AI agent, used every day</span>
+              <span class="toggle__text"><span class="toggle__name">pwr-up</span> Powerlifting app with a Claude agent that reviews your training every week</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
@@ -304,13 +307,13 @@
         <li id="mri">
           <h3>
             <button class="toggle" type="button" aria-expanded="false" aria-controls="mri-detail">
-              <span class="toggle__text"><span class="toggle__name">MRI segmentation and uncertainty</span> HexAI Lab, University of Pittsburgh</span>
+              <span class="toggle__text"><span class="toggle__name">MRI segmentation and reinforcement learning</span> Showing how sure a model is, HexAI Lab at Pittsburgh</span>
               <span class="toggle__sign" aria-hidden="true"></span>
             </button>
           </h3>
           <div class="panel" id="mri-detail"><div>
             <div class="detail">
-              <p>At the lab I’m building the pipeline that segments the MRI scans for one project. On another one I own the uncertainty estimation, so you can see how sure the model is about an answer. The rest of the lab and I are writing that manuscript together.</p>
+              <p>At the lab I’m building the pipeline that segments the MRI scans for one project. On a reinforcement-learning project I own the uncertainty estimation, so you can see how sure the model is about an answer. The rest of the lab and I are writing that manuscript together.</p>
             </div>
           </div></div>
         </li>
